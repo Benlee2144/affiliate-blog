@@ -57,7 +57,7 @@ Here are our top picks across different categories, each proven to deliver relia
 
 ## 1. Hamilton Beach FlexBrew - Best Overall Under $50
 
-**Price: $45-49** | [Amazon Link](https://www.amazon.com/dp/B01M5BNS8D?tag=amazonfi08e0c-20)
+**Price: $45-49** | [Amazon Link](https://www.amazon.com/dp/B07684BPLB?tag=amazonfi08e0c-20)
 
 This versatile coffee maker brews both single-serve K-cups and full carafes. For more premium coffee options, check our [best coffee makers with grinders guide](/best-coffee-makers-with-grinders-2026/).
 
@@ -75,7 +75,7 @@ This versatile coffee maker brews both single-serve K-cups and full carafes. For
 
 ## 2. BLACK+DECKER 8-Cup Food Processor - Best Food Prep
 
-**Price: $38-42** | [Amazon Link](https://www.amazon.com/dp/B01FX0I9KG?tag=amazonfi08e0c-20)
+**Price: $38-42** | [Amazon Link](https://www.amazon.com/dp/B0841NBX4Y?tag=amazonfi08e0c-20)
 
 Surprisingly capable food processor that handles most kitchen prep tasks.
 
@@ -93,7 +93,7 @@ Surprisingly capable food processor that handles most kitchen prep tasks.
 
 ## 3. NutriBullet Pro 900 - Best Personal Blender
 
-**Price: $47-49** | [Amazon Link](https://www.amazon.com/dp/B01KGSRX8K?tag=amazonfi08e0c-20)
+**Price: $47-49** | [Amazon Link](https://www.amazon.com/dp/B0163K1Z3G?tag=amazonfi08e0c-20)
 
 Powerful personal blender that creates smooth smoothies from tough ingredients.
 
@@ -111,7 +111,7 @@ Powerful personal blender that creates smooth smoothies from tough ingredients.
 
 ## 4. Aroma 6-Cup Rice Cooker - Best Set-and-Forget Appliance
 
-**Price: $27-29** | [Amazon Link](https://www.amazon.com/dp/B01C8Q1R6A?tag=amazonfi08e0c-20)
+**Price: $27-29** | [Amazon Link](https://www.amazon.com/dp/B00N9N6GOY?tag=amazonfi08e0c-20)
 
 Simple rice cooker that delivers perfect rice every time.
 
@@ -129,7 +129,7 @@ Simple rice cooker that delivers perfect rice every time.
 
 ## 5. COSORI Electric Kettle - Best Fast Boiling
 
-**Price: $37-39** | [Amazon Link](https://www.amazon.com/dp/B077JGQJPX?tag=amazonfi08e0c-20)
+**Price: $37-39** | [Amazon Link](https://www.amazon.com/dp/B08PP48979?tag=amazonfi08e0c-20)
 
 Fast-heating electric kettle with safety features and modern design.
 
@@ -165,7 +165,7 @@ Hot-air popcorn maker creates healthy snacks without oil.
 
 ## 7. BLACK+DECKER 2-Slice Toaster - Best Even Browning
 
-**Price: $23-24** | [Amazon Link](https://www.amazon.com/dp/B01M5DDRHR?tag=amazonfi08e0c-20)
+**Price: $23-24** | [Amazon Link](https://www.amazon.com/dp/B008YS1ZAO?tag=amazonfi08e0c-20)
 
 Simple toaster that delivers consistent results at a great price.
 

@@ -59,7 +59,7 @@ For more laptop stand options, see our detailed [laptop stands for better postur
 
 ## 1. Monitor Stand with Storage Drawers - Best Overall Value
 
-**Price: $49** | [Amazon Link](https://www.amazon.com/dp/B07H4VK1TV?tag=amazonfi08e0c-20)
+**Price: $49** | [Amazon Link](https://www.amazon.com/dp/B086QY59HW?tag=amazonfi08e0c-20)
 
 Raises monitor to proper height while providing valuable desktop storage. For a more comprehensive ergonomic upgrade, consider our [best ergonomic office chairs guide](/best-ergonomic-office-chairs-2026/).
 
@@ -77,7 +77,7 @@ Raises monitor to proper height while providing valuable desktop storage. For a 
 
 ## 2. Keyboard and Mouse Wrist Rest Set - Best Ergonomic Support
 
-**Price: $29** | [Amazon Link](https://www.amazon.com/dp/B07PJ6QQ3C?tag=amazonfi08e0c-20)
+**Price: $29** | [Amazon Link](https://www.amazon.com/dp/B01A92ETXM?tag=amazonfi08e0c-20)
 
 Memory foam wrist supports that reduce strain during typing and mouse use.
 
@@ -95,7 +95,7 @@ Memory foam wrist supports that reduce strain during typing and mouse use.
 
 ## 3. LED Desk Lamp with USB Charging - Best Task Lighting
 
-**Price: $59** | [Amazon Link](https://www.amazon.com/dp/B08FJ7SXR1?tag=amazonfi08e0c-20)
+**Price: $59** | [Amazon Link](https://www.amazon.com/dp/B08923SXXP?tag=amazonfi08e0c-20)
 
 Adjustable LED lamp with multiple brightness levels and device charging capability.
 
@@ -131,7 +131,7 @@ Professional-grade microphone that dramatically improves call and recording qual
 
 ## 5. Desktop Organizer with Charging Station - Best Organization
 
-**Price: $39** | [Amazon Link](https://www.amazon.com/dp/B07Q7MRZQP?tag=amazonfi08e0c-20)
+**Price: $39** | [Amazon Link](https://www.amazon.com/dp/B0D7VL1CF2?tag=amazonfi08e0c-20)
 
 All-in-one organizer that manages cables, devices, and office supplies.
 
@@ -149,7 +149,7 @@ All-in-one organizer that manages cables, devices, and office supplies.
 
 ## 6. Lumbar Support Cushion - Best Back Comfort
 
-**Price: $34** | [Amazon Link](https://www.amazon.com/dp/B077PZQZPD?tag=amazonfi08e0c-20)
+**Price: $34** | [Amazon Link](https://www.amazon.com/dp/B01IJNJAZ0?tag=amazonfi08e0c-20)
 
 Memory foam cushion that improves posture and reduces back pain.
 
@@ -167,7 +167,7 @@ Memory foam cushion that improves posture and reduces back pain.
 
 ## 7. Magnetic Whiteboard Calendar - Best Visual Planning
 
-**Price: $24** | [Amazon Link](https://www.amazon.com/dp/B07QRJB2QV?tag=amazonfi08e0c-20)
+**Price: $24** | [Amazon Link](https://www.amazon.com/dp/B07FW3B53J?tag=amazonfi08e0c-20)
 
 Monthly planning calendar that keeps important dates and tasks visible.
 
@@ -185,7 +185,7 @@ Monthly planning calendar that keeps important dates and tasks visible.
 
 ## 8. Laptop Stand Adjustable - Best Laptop Ergonomics
 
-**Price: $44** | [Amazon Link](https://www.amazon.com/dp/B07NLMLZY8?tag=amazonfi08e0c-20)
+**Price: $44** | [Amazon Link](https://www.amazon.com/dp/B08M94BTYC?tag=amazonfi08e0c-20)
 
 Adjustable stand that improves laptop screen height and promotes better posture.
 
