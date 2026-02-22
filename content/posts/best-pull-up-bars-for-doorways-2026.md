@@ -15,8 +15,8 @@ product_image: "/images/products/iron-gym-pull-up-bar-1.jpg"
 brand: "Iron Gym"
 rating: 4.4
 price: "$34.99"
-affiliate_link: "https://www.amazon.com/dp/B01HMJZKNK?tag=amazonfi08e0c-20"
-asin: "B01HMJZKNK"
+affiliate_link: "https://www.amazon.com/dp/B001EJMS6K?tag=amazonfi08e0c-20"
+asin: "B001EJMS6K"
 author: "Benjamin Arp"
 showToc: true
 TocOpen: false
@@ -66,7 +66,7 @@ Steel doesn't flex. It either holds or it doesn't, and for reputable bars it hol
 
 ## The Iron Gym: What $35 Actually Buys You
 
-The [Iron Gym Total Upper Body Workout Bar](https://www.amazon.com/dp/B01HMJZKNK?tag=amazonfi08e0c-20) is the answer most people should land on.
+The [Iron Gym Total Upper Body Workout Bar](https://www.amazon.com/dp/B001EJMS6K?tag=amazonfi08e0c-20) is the answer most people should land on.
 
 Setup takes under two minutes. The bar hooks over the door trim, rests on the inside of the doorframe, and your bodyweight pressing down keeps it in place. No screws, no tools.
 
@@ -80,7 +80,7 @@ The steel frame is noticeably heavier than budget bars — that weight is rigidi
 
 ## The Upgrade Pick: Perfect Fitness Multi-Gym
 
-The [Perfect Fitness Multi-Gym](https://www.amazon.com/dp/B01N4JLKPU?tag=amazonfi08e0c-20) runs about $50. It's the same basic design as the Iron Gym but adds a stabilizing bar that extends along the floor when you use it for push-up or dip variations.
+The [Perfect Fitness Multi-Gym](https://www.amazon.com/dp/B01KN17NTQ?tag=amazonfi08e0c-20) runs about $50. It's the same basic design as the Iron Gym but adds a stabilizing bar that extends along the floor when you use it for push-up or dip variations.
 
 In practice, this means you can use the bar on the floor for push-up grips that are elevated and angled — it opens up more exercise variety than the bare Iron Gym.
 
@@ -109,6 +109,6 @@ Don't buy the plastic one.
 | Bar | Price | Material | Weight Limit | Grip Options | Best For |
 |-----|-------|----------|-------------|--------------|-----|
 | Budget no-name | ~$15 | Plastic bracket | 200 lbs | 1-2 | Skip it |
-| [Iron Gym Total](https://www.amazon.com/dp/B01HMJZKNK?tag=amazonfi08e0c-20) | ~$35 | Steel | 300 lbs | 3 | Most people |
-| [Perfect Fitness Multi](https://www.amazon.com/dp/B01N4JLKPU?tag=amazonfi08e0c-20) | ~$50 | Steel | 300 lbs | 3 + floor | Want more variety |
+| [Iron Gym Total](https://www.amazon.com/dp/B001EJMS6K?tag=amazonfi08e0c-20) | ~$35 | Steel | 300 lbs | 3 | Most people |
+| [Perfect Fitness Multi](https://www.amazon.com/dp/B01KN17NTQ?tag=amazonfi08e0c-20) | ~$50 | Steel | 300 lbs | 3 + floor | Want more variety |
 | Titan Doorway Mounted | ~$55 | Steel (screwed in) | 400 lbs | 3 | Homeowners only |
