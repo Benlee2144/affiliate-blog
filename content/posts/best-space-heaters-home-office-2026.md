@@ -18,7 +18,7 @@ product_image: "/images/products/vornado-avh10.jpg"
 brand: "Vornado"
 rating: 4.5
 price: "$100"
-asin: "B08BESTSPACE0"
+asin: "B00SVIOFNGCE0"
 affiliate_link: "https://www.amazon.com/dp/B00SVIOFNG?tag=amazonfi08e0c-20"
 
 cover:

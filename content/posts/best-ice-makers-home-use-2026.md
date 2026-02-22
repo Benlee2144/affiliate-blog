@@ -18,7 +18,7 @@ product_image: "/images/products/ge-profile-opal-2.jpg"
 brand: "GE Profile"
 rating: 4.5
 price: "$580"
-asin: "B08BESTICEM00"
+asin: "B0964BF4N7M00"
 affiliate_link: "https://amzn.to/ge-profile-opal-2-ice-maker"
 
 cover:

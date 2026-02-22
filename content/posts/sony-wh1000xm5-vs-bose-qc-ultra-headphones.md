@@ -18,7 +18,7 @@ product_image: "/images/products/sony-wh1000xm5-vs-1.jpg"
 brand: "Sony / Bose"
 rating: 4.7
 price: "$298-429"
-asin: "B08SONYWH1000"
+asin: "B09XS7JWHH000"
 affiliate_link: "https://www.amazon.com/dp/B09XS7JWHH?tag=amazonfi08e0c-20"
 
 author: "Ben Arp"

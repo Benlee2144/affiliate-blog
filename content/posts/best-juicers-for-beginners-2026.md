@@ -18,7 +18,7 @@ product_image: "/images/products/breville-juice-fountain-cold-plus.jpg"
 brand: "Various"
 rating: 4.4
 price: "$70-300"
-asin: "B08BESTJUICE0"
+asin: "B07QSXF9V9CE0"
 affiliate_link: "https://www.amazon.com/dp/B07QSXF9V9?tag=amazonfi08e0c-20"
 
 author: "Ben Arp"

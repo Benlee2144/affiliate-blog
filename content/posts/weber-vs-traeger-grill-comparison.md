@@ -18,7 +18,7 @@ product_image: "/images/products/weber-vs-traeger-1.jpg"
 brand: "Weber / Traeger"
 rating: 4.6
 price: "$219-1,299"
-asin: "B08WEBERVST00"
+asin: "B00MKB5TXAT00"
 affiliate_link: "https://www.amazon.com/dp/B00MKB5TXA?tag=amazonfi08e0c-20"
 
 author: "Ben Arp"

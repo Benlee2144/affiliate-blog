@@ -11,7 +11,7 @@ price: "$349"
 brand: "Roborock"
 product_name: "Q5 Pro Robot Vacuum"
 affiliate_link: "https://amzn.to/roborock-q5-pro"
-asin: "B0B7QRKPRO"
+asin: "B0C7VLHMQR"
 
 faq:
   - question: "Is the Roborock Q5 Pro Review 2026 worth buying in 2026?"

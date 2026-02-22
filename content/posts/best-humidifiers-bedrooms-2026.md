@@ -18,7 +18,7 @@ product_image: "/images/products/levoit-lv600s.jpg"
 brand: "Levoit"
 rating: 4.4
 price: "$95.99"
-asin: "B08BESTHUMID0"
+asin: "B095KGXPW5ID0"
 affiliate_link: "https://amzn.to/levoit-lv600s-humidifier"
 
 cover:

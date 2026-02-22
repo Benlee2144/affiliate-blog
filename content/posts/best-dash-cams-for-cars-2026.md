@@ -18,7 +18,7 @@ product_image: "/images/products/viofo-a229-pro.jpg"
 brand: "Various"
 rating: 4.5
 price: "$30-200"
-asin: "B08BESTDASH00"
+asin: "B0CKYFSKNNH00"
 affiliate_link: "https://www.amazon.com/dp/B0CKYFSKNN?tag=amazonfi08e0c-20"
 
 author: "Ben Arp"

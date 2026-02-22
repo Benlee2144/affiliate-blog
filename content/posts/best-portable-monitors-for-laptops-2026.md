@@ -18,7 +18,7 @@ product_image: "/images/products/viewsonic-td1656-2k.jpg"
 brand: "ViewSonic"
 rating: 4.5
 price: "$299"
-asin: "B08BESTPORTA0"
+asin: "B0D4DQCCWRTA0"
 affiliate_link: "https://www.amazon.com/dp/B0D4DQCCWR?tag=amazonfi08e0c-20"
 
 cover:

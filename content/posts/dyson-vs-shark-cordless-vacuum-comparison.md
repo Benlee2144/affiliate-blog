@@ -18,7 +18,7 @@ product_image: "/images/products/dyson-vs-shark-1.jpg"
 brand: "Dyson / Shark"
 rating: 4.5
 price: "$350-750"
-asin: "B08DYSONVSS00"
+asin: "B0979R48CXS00"
 affiliate_link: "https://www.amazon.com/dp/B0979R48CX?tag=amazonfi08e0c-20"
 
 author: "Ben Arp"

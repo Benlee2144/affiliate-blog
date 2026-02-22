@@ -18,7 +18,7 @@ product_image: "/images/products/withings-body-smart.jpg"
 brand: "Withings"
 rating: 4.6
 price: "$99.95"
-asin: "B08BESTSMART0"
+asin: "B0C3JNJPZ7RT0"
 affiliate_link: "https://amzn.to/withings-body-smart-scale"
 
 cover:

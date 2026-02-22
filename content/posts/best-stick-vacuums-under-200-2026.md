@@ -11,7 +11,7 @@ price: "$150-$200"
 brand: "Multiple"
 product_name: "Budget Stick Vacuums"
 affiliate_link: "https://amzn.to/budget-stick-vacuums"
-asin: "B08PLACEHOLDER"
+asin: "B00C351GBCLDER"
 
 faq:
   - question: "What are the best stick vacuums under $200 in 2026?"

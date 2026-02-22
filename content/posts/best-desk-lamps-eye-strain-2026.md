@@ -18,7 +18,7 @@ product_image: "/images/products/benq-screenbar-halo.jpg"
 brand: "BenQ"
 rating: 4.8
 price: "$170"
-asin: "B08BESTDESK00"
+asin: "B08WT889V3K00"
 affiliate_link: "https://www.amazon.com/dp/B08WT889V3?tag=amazonfi08e0c-20"
 
 cover:

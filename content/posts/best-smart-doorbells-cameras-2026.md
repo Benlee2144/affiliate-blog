@@ -18,7 +18,7 @@ product_image: "/images/products/eufy-e340-doorbell.jpg"
 brand: "Eufy"
 rating: 4.6
 price: "$180"
-asin: "B08BESTSMART0"
+asin: "B0CD7NT4Y9RT0"
 affiliate_link: "https://www.amazon.com/dp/B0DDTSXJDV?tag=amazonfi08e0c-20"
 
 cover:

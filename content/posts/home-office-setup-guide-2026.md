@@ -20,7 +20,7 @@ brand: "Multiple"
 price: "$500-$2000"
 rating: 4.9
 affiliate_link: "https://amzn.to/home-office-essentials"
-asin: "B08HOMEOFFICE"
+asin: "B094N16PQMICE"
 
 showToc: true
 TocOpen: true

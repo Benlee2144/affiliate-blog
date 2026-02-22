@@ -18,7 +18,7 @@ product_image: "/images/products/espro-p3.jpg"
 brand: "Espro"
 rating: 4.5
 price: "$37.46"
-asin: "B08BESTFRENC0"
+asin: "B011WTM622NC0"
 affiliate_link: "https://amzn.to/espro-p3-french-press"
 
 cover:

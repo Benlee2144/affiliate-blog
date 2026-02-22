@@ -18,7 +18,7 @@ product_image: "/images/products/myweigh-kd8000-bakers-scale.jpg"
 brand: "MyWeigh"
 rating: 4.5
 price: "$45"
-asin: "B08BESTKITCH0"
+asin: "B00VEKX35YCH0"
 affiliate_link: "https://www.amazon.com/dp/B00VEKX35Y?tag=amazonfi08e0c-20"
 
 cover:

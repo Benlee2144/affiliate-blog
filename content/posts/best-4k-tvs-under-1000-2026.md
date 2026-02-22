@@ -18,7 +18,7 @@ product_image: "/images/products/tcl-qm6k-65.jpg"
 brand: "TCL"
 rating: 4.7
 price: "$600"
-asin: "B08BEST4KTV00"
+asin: "B0DSRSTJ54V00"
 affiliate_link: "https://www.amazon.com/dp/B0DSRSTJ54?tag=amazonfi08e0c-20"
 
 cover:

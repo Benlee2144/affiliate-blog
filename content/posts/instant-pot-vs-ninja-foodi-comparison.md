@@ -18,7 +18,7 @@ product_image: "/images/products/instant-pot-vs-1.jpg"
 brand: "Instant Pot / Ninja"
 rating: 4.6
 price: "$99-179"
-asin: "B08INSTANTPO0"
+asin: "B09MZTP44LPO0"
 affiliate_link: "https://www.amazon.com/dp/B09MZTP44L?tag=amazonfi08e0c-20"
 
 author: "Ben Arp"

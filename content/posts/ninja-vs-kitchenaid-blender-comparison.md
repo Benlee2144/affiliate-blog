@@ -18,7 +18,7 @@ product_image: "/images/products/ninja-bl770-vs-1.jpg"
 brand: "Ninja / KitchenAid"
 rating: 4.5
 price: "$149-249"
-asin: "B08NINJAVSK00"
+asin: "B00939I7EKK00"
 affiliate_link: "https://www.amazon.com/dp/B00939I7EK?tag=amazonfi08e0c-20"
 
 author: "Ben Arp"

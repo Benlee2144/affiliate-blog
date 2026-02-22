@@ -18,7 +18,7 @@ product_image: "/images/products/logitech-brio-500-webcam.jpg"
 brand: "Logitech"
 rating: 4.6
 price: "$100"
-asin: "B08BESTWEBCA0"
+asin: "B09QWVYK6VCA0"
 affiliate_link: "https://www.amazon.com/dp/B09QWVYK6V?tag=amazonfi08e0c-20"
 
 cover:

@@ -18,7 +18,7 @@ product_image: "/images/products/breville-bdc650bss.jpg"
 brand: "Breville"
 rating: 4.4
 price: "$300"
-asin: "B08BESTCOFFE0"
+asin: "B00VGGVQCIFE0"
 affiliate_link: "https://www.amazon.com/dp/B00VGGVQCI?tag=amazonfi08e0c-20"
 
 cover:

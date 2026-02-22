@@ -18,7 +18,7 @@ product_image: "/images/products/cuisinart-dfp-14bcny.jpg"
 brand: "Cuisinart"
 rating: 4.6
 price: "$220"
-asin: "B08BESTFOOD00"
+asin: "B01AXM4WV2D00"
 affiliate_link: "https://www.amazon.com/dp/B01AXM4WV2?tag=amazonfi08e0c-20"
 
 cover:

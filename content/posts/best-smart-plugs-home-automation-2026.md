@@ -18,7 +18,7 @@ product_image: "/images/products/kasa-ep25-smart-plug.jpg"
 brand: "TP-Link"
 rating: 4.7
 price: "$28"
-asin: "B08BESTSMART0"
+asin: "B0B14C719TRT0"
 affiliate_link: "https://www.amazon.com/dp/B0B14C719T?tag=amazonfi08e0c-20"
 
 cover:

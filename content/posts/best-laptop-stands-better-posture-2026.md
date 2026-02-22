@@ -18,7 +18,7 @@ product_image: "/images/products/lamicall-adjustable-laptop-stand.jpg"
 brand: "Lamicall"
 rating: 4.5
 price: "$25"
-asin: "B08BESTLAPTO0"
+asin: "B08M94BTYCTO0"
 affiliate_link: "https://www.amazon.com/dp/B08M94BTYC?tag=amazonfi08e0c-20"
 
 cover:

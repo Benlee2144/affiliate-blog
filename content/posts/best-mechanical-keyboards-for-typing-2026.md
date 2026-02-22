@@ -18,7 +18,7 @@ product_image: "/images/products/keychron-q5-max.jpg"
 brand: "Keychron"
 rating: 4.6
 price: "$189"
-asin: "B08BESTMECHA0"
+asin: "B0CR7HH51PHA0"
 affiliate_link: "https://amzn.to/keychron-q5-max-keyboard"
 
 cover:

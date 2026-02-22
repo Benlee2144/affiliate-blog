@@ -20,7 +20,7 @@ brand: "Multiple"
 price: "$300-$1500"
 rating: 4.9
 affiliate_link: "https://amzn.to/kitchen-appliances-guide"
-asin: "B08KITCHENAPP"
+asin: "B0936FGLQSAPP"
 
 showToc: true
 TocOpen: true
