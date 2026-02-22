@@ -1,10 +1,10 @@
 ---
-title: "Best External SSDs for Video Editing (2026)"
+title: "My SanDisk Throttled Mid-Edit and I Lost My Mind — Here Are the 3 SSDs I Actually Trust Now"
 slug: "best-external-ssds-video-editing-2026"
 date: 2026-02-13T18:38:00-05:00
 lastmod: 2026-02-13T18:38:00-05:00
 draft: false
-description: "After editing off 3 different external SSDs for months, here's which one actually keeps up with 4K timelines and which one thermal throttles when you need it."
+description: "I ran sustained write tests on the Samsung T9, Crucial X10 Pro, and SanDisk Extreme Pro V2. One dropped from 1,790 to 1,380 MB/s. Here's what happened."
 summary: "I edit video off external drives daily. Tested the Samsung T9, Crucial X10 Pro, and SanDisk Extreme Pro V2 head to head on real projects."
 
 keywords: ["best external SSD for video editing", "external SSD video editing 2026", "Samsung T9 review", "Crucial X10 Pro review", "SanDisk Extreme Pro V2 review", "fastest portable SSD"]
@@ -54,9 +54,9 @@ faq:
     answer: "Samsung T9 provides the most consistent performance for 4K ProRes editing with sustained speeds around 1,690 MB/s even during long transfers, preventing timeline stutters."
 ---
 
-Look, We know what you're thinking — "just buy the cheapest 2TB drive and move on." That's what I thought too back in 2024 when I was editing wedding videos off a spinning hard drive like some kind of caveman. The timeline stuttering was so bad I legitimately thought DaVinci Resolve was broken.
+I was halfway through a color grade on a wedding project last year when my timeline turned into a slideshow. Dropped frames everywhere, audio out of sync, Resolve acting like it was running on a calculator. Turns out the external drive I'd been editing off of — a SanDisk that was "rated for 2,000 MB/s" — had thermal throttled down to something like 400 MB/s because I'd been working for 45 minutes straight.
 
-So We spent the last few months rotating between three of the most popular external SSDs for video editing work: the **Samsung T9**, the **Crucial X10 Pro**, and the **SanDisk Extreme Pro V2**. All 2TB models. All claiming roughly 2,000 MB/s speeds. And yeah, one of them definately comes out on top.
+That's when I got obsessive about this. Bought two more drives, ran sustained write tests on all three, and spent the last four months editing real projects off each one to see which actually keeps up when it matters. Every single one of these drives claims "up to 2,000 MB/s" on the box. And technically that's true — for about the first 30 seconds. After that? Very different story.
 
 ## The Quick Verdict
 

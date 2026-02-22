@@ -63,7 +63,7 @@ amazon_review_count: 2347
 
 Okay real talk. We have both of these sitting on my kitchen counter right now and my wife has been giving me the "one of them needs to go" look for about three months. So I figured I'd settle this once and for all — for myself and for anyone else drowning in the Instant Pot vs Ninja Foodi debate online.
 
-I've had the [Instant Pot Duo Plus](https://www.amazon.com/dp/B09MZTP44L?tag=amazonfi08e0c-20) for about two years and the [Ninja Foodi 6.5qt](https://www.amazon.com/dp/B07S85TPLG?tag=amazonfi08e0c-20) for about 18 months. Both get used multiple times per week. I'm not a food blogger — I'm a regular dude who meal preps chicken, makes soups, and occasionally tries to impress people with "homemade" pulled pork that the pressure cooker did 95% of the work on.
+I've had the [Instant Pot Duo Plus](https://www.amazon.com/dp/B09MZTP44L?tag=amazonfi08e0c-20) for about two years and the [Ninja Foodi 6.5qt](https://www.amazon.com/dp/B089TPT5L5?tag=amazonfi08e0c-20) for about 18 months. Both get used multiple times per week. I'm not a food blogger — I'm a regular dude who meal preps chicken, makes soups, and occasionally tries to impress people with "homemade" pulled pork that the pressure cooker did 95% of the work on.
 
 Here's what I've learned.
 
@@ -416,7 +416,7 @@ If the Ninja Foodi replaces a separate air fryer ($60-120), the premium pays for
 | Versatility | Ninja Foodi |
 | Price | Instant Pot ($99 vs $179) |
 
-**My recommendation:** If you don't already own an air fryer, the [Ninja Foodi](https://www.amazon.com/dp/B07S85TPLG?tag=amazonfi08e0c-20) is compelling. Two appliances in one saves money and space (kinda — it's big). That pressure-cook-then-crisp workflow is genuinely useful.
+**My recommendation:** If you don't already own an air fryer, the [Ninja Foodi](https://www.amazon.com/dp/B089TPT5L5?tag=amazonfi08e0c-20) is compelling. Two appliances in one saves money and space (kinda — it's big). That pressure-cook-then-crisp workflow is genuinely useful.
 
 If you already have an air fryer — or if you want the best pressure cooker experience specifically — get the [Instant Pot Duo Plus](https://www.amazon.com/dp/B09MZTP44L?tag=amazonfi08e0c-20). It's cheaper, more reliable, and better at the one thing multi-cookers are actually supposed to do well.
 
@@ -426,4 +426,4 @@ If you're still on the fence, check out our roundup of [the best air fryers for 
 
 {{< cta-button url="https://www.amazon.com/dp/B09MZTP44L?tag=amazonfi08e0c-20" text="Check Instant Pot Price on Amazon" >}}
 
-{{< cta-button url="https://www.amazon.com/dp/B07S85TPLG?tag=amazonfi08e0c-20" text="Check Ninja Foodi Price on Amazon" >}}
+{{< cta-button url="https://www.amazon.com/dp/B089TPT5L5?tag=amazonfi08e0c-20" text="Check Ninja Foodi Price on Amazon" >}}

@@ -18,8 +18,8 @@ product_image: "/images/products/samsung-tab-s9-1.jpg"
 brand: "Samsung"
 rating: 4.6
 price: "$849.99"
-affiliate_link: "https://www.amazon.com/dp/B0C4B9M3PD?tag=amazonfi08e0c-20"
-asin: "B0C4B9M3PD"
+affiliate_link: "https://www.amazon.com/dp/B0C4BC6R95?tag=amazonfi08e0c-20"
+asin: "B0C4BC6R95"
 
 author: "Ben Arp"
 showToc: true
@@ -104,7 +104,7 @@ The Tab S9 succeeds where previous Android tablets failed: it genuinely competes
 - You need maximum gaming performance (iPad Pro's M2 chip leads)
 - Simplicity matters more than features (iPad has cleaner experience)
 
-{{< cta-button url="https://www.amazon.com/dp/B0C4B9M3PD?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
+{{< cta-button url="https://www.amazon.com/dp/B0C4BC6R95?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
 
 ---
 
@@ -504,7 +504,7 @@ The Samsung Galaxy Tab S9 represents the culmination of years of Android tablet 
 
 For Android users seeking a premium tablet experience, the Galaxy Tab S9 delivers flagship quality without forcing an ecosystem switch. While the app ecosystem still trails iPad, the hardware excellence and unique features make it the best Android tablet money can buy.
 
-{{< cta-button url="https://www.amazon.com/dp/B0C4B9M3PD?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
+{{< cta-button url="https://www.amazon.com/dp/B0C4BC6R95?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
 
 ---
 

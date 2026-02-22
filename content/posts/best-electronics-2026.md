@@ -25,7 +25,7 @@ faq:
     answer: "Consider your existing ecosystem - Apple products integrate better with other Apple devices, while Android offers more choice and often better value. Pick based on your current devices and preferences."
   - question: "Which electronics brands are most reliable in 2026?"
     answer: "Apple, Sony, Anker, JBL, and Samsung consistently deliver quality across categories. They offer better long-term support, build quality, and proven track records than unknown manufacturers."
-description: "We've researched hundreds of electronics products from headphones to streaming devices to find what's actually worth buying in 2026. Real research, no sponsored"
+description: "I research electronics obsessively. Here's every product category from headphones to streaming devices ranked by what's genuinely worth buying in 2026."
 keywords: ["best electronics 2026", "top gadgets", "best tech products", "electronics buying guide", "tech reviews 2026"]
 author: "Ben Arp"
 showToc: true

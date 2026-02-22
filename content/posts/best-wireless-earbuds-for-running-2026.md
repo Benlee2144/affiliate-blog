@@ -113,7 +113,7 @@ And some people report ear pain after long runs. The hooks are stiff, and if you
 
 ![Shokz OpenRun Pro 2 bone conduction headphones product image with detailed view and professional lighting](/images/products/shokz-openrun-pro-2-1.jpg)
 
-**Price:** $179 | [See if it's on sale](https://www.amazon.com/dp/B0D2HKCMBP?tag=amazonfi08e0c-20)
+**Price:** $179 | [See if it's on sale](https://www.amazon.com/dp/B0D7HD7N23?tag=amazonfi08e0c-20)
 
 Bone conduction headphones are polarizing. Either you love the situational awareness or you think the sound quality is unacceptable. The OpenRun Pro 2 is Shokz's attempt to bridge that gap.
 

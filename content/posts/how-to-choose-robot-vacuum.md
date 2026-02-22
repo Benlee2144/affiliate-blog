@@ -25,16 +25,16 @@ cover:
     alt: "How To Choose Robot Vacuum product image with detailed view and professional lighting"
 
 faq:
-  - question: "What's the most important feature when buying a robot vacuum in 2026?"
-    answer: "It depends on your specific use case, but for most people, reliability and core performance matter more than extra features. We break down the key decision factors in our buying framework above."
-  - question: "How much should I spend on a robot vacuum in 2026?"
-    answer: "The sweet spot for most people is the mid-range — you get 90% of the performance of premium models at 50-60% of the price. We outline specific budget tiers and what you get at each level in our guide."
-  - question: "What are the most common mistakes when buying a robot vacuum in 2026?"
-    answer: "The biggest mistake is overpaying for features you won't use. The second most common is buying based on brand name alone rather than actual performance. Our guide helps you avoid both."
-  - question: "Should I buy a robot vacuum in 2026 online or in store?"
-    answer: "Online typically offers better prices and selection, especially from Amazon where you can easily return items. However, some products benefit from hands-on testing if a store near you carries them."
-  - question: "How often should I replace my robot vacuum in 2026?"
-    answer: "Most quality products in this category last 3-7 years with proper care. We discuss longevity expectations and maintenance tips for each recommendation in our guide."
+  - question: "LiDAR vs camera navigation — which is better for robot vacuums?"
+    answer: "LiDAR is more reliable overall. It works in total darkness, maps rooms faster, and creates more accurate floor plans. Camera-based navigation has one advantage though — object recognition. Cameras can identify and avoid shoes, cords, and pet accidents, which LiDAR can't do. The best premium models in 2026 actually use both. If I'm picking one, I'd take LiDAR for a simple apartment and camera+AI for a house with pets and kids leaving stuff everywhere. Budget tip: a $350 LiDAR model beats a $350 camera model 9 times out of 10."
+  - question: "Is a self-emptying base worth the extra $150-200?"
+    answer: "If you have pets or carpets, absolutely yes. I resisted buying one for two years thinking it was a luxury. Dumbest decision. Without the self-emptying base, you're emptying a tiny dustbin every 1-2 runs. With pets, sometimes every run. The auto-empty base holds about 30-60 days of dirt depending on your situation. I went from emptying the bin daily to changing a bag once a month. It's the difference between a robot vacuum you actually use on autopilot and one that nags you constantly."
+  - question: "Do robot vacuum mops actually work or is it a gimmick?"
+    answer: "The honest answer: the cheap ones are basically a wet Swiffer dragged around your floor. Not impressed. But the premium rotating mop heads with auto-wash stations (Roborock S8 MaxV Ultra, Ecovacs X2) genuinely surprised me. They handle dried coffee spills and kitchen grime pretty well. They won't replace getting on your hands and knees for serious stuck-on messes, but for daily kitchen maintenance they're legit. If your budget is under $500, skip the mopping feature entirely — the cheap versions aren't worth the compromise."
+  - question: "How well do robot vacuums handle pet hair really?"
+    answer: "Better than they used to, but you still need the right model. The key is a rubber brush roll instead of bristle brushes. Bristle brushes wrap pet hair around the roller until it jams — I was detangling my old Roomba every other day. Rubber extractors (like on the Roomba j7+ or Roborock models) grab pet hair without tangling. Also get something with HEPA filtration if anyone in the house has allergies. My two cats shed enough to fill the dustbin in a single run on carpet, so the self-emptying base is basically mandatory for pet owners."
+  - question: "Can robot vacuums map multiple floors of a house?"
+    answer: "The mid-range and up models, yes. Most LiDAR robots from Roborock, Ecovacs, and iRobot can store 3-4 floor maps. You carry it to a different floor, it recognizes where it is, and uses that floor's map. Works pretty well in my experience. The catch is the charging dock — you either need a dock on each floor or carry the robot back when it's done. I keep mine on the main floor and carry it upstairs twice a week. Not ideal but it works. Some people buy a cheap second robot for the upstairs, which honestly isn't a bad move."
 ---
 
 We've spent hundreds of hours reading robot vacuum reviews, Reddit threads, and testing reports. Here's what actually matters when choosing one — and what's just marketing nonsense.

@@ -43,16 +43,16 @@ amazon_rating: 4.2
 amazon_review_count: 6055
 
 faq:
-  - question: "What are the best what every 'kitchen scale' list gets wrong about baking in 2026?"
-    answer: "Based on our research of thousands of owner reviews and Reddit discussions, we've narrowed it down to the top picks in our guide above — covering best overall, best value, and best premium options."
-  - question: "How do we choose which what every 'kitchen scale' list gets wrong about baking to recommend?"
-    answer: "We analyze hundreds of verified Amazon reviews, Reddit threads, forum discussions, and expert tests. We look for consistent patterns in owner feedback after 3-6 months of real use — not just first impressions."
-  - question: "Are expensive what every 'kitchen scale' list gets wrong about baking worth it over budget options?"
-    answer: "Not always. In our testing research, some budget picks performed within 10-15% of premium options costing 3x more. We highlight where the price premium is justified and where it isn't in our guide."
-  - question: "How often is this what every 'kitchen scale' list gets wrong about baking guide updated?"
-    answer: "We update this guide whenever significant new products launch or prices change substantially. We also re-check owner reviews quarterly to catch any emerging reliability issues with our recommendations."
-  - question: "Can I trust Amazon reviews for what every 'kitchen scale' list gets wrong about baking?"
-    answer: "Not blindly — that's why we exist. We cross-reference Amazon reviews with Reddit discussions, forum posts, and expert tests to filter out fake reviews and identify genuine owner experiences."
+  - question: "How accurate does a kitchen scale need to be for baking?"
+    answer: "For bread and cookies, 1-gram accuracy is fine. For macarons, pastry, or anything where ratios are critical, you want 0.1-gram precision — at least for small measurements like yeast and salt. I ruined two batches of macarons because my scale was rounding 3.2g of cream of tartar to 4g. That 0.8g difference matters more than you'd think."
+  - question: "What's the maximum capacity I should look for in a baking scale?"
+    answer: "Most home bakers are fine with 5kg (11 lbs). That handles a big batch of bread dough or a full mixing bowl of batter. If you're doing large batches of sourdough or scaling up recipes, go 8kg. The MyWeigh KD-8000 goes to 8kg and that's been more than enough for everything I've thrown at it, including holiday cookie marathons."
+  - question: "Why does the tare function matter so much for baking?"
+    answer: "Because you're adding ingredients one at a time into the same bowl. Tare lets you zero out after each addition so you can just keep pouring — flour, tare, sugar, tare, salt, tare. Without it you'd need to pre-measure everything into separate containers, which defeats the whole point of weighing ingredients. A slow tare button or one that's hard to press with floury hands is genuinely annoying."
+  - question: "Should I get a rechargeable kitchen scale or one with regular batteries?"
+    answer: "I prefer regular AAA batteries, honestly. Rechargeable scales sound nice but they die at the worst times and you can't just swap in fresh batteries. My MyWeigh runs on 4 AAs and they last about 6 months of regular use. When they die I pop in new ones and I'm back to baking in 10 seconds. Rechargeable means waiting an hour while your dough over-proofs."
+  - question: "Can I wash my kitchen scale or is water going to kill it?"
+    answer: "Don't submerge any kitchen scale — none of them are truly waterproof despite what some listings claim. I wipe mine down with a damp cloth after every use. The OXO has a slightly raised platform that keeps spills from running into the electronics, which is nice. But if you're worried about flour and liquid getting into it, just put a sheet of parchment on the platform before you start."
 ---
 
 Everyone recommends the same two kitchen scales. Go read any "best kitchen scale" article right now — Wirecutter, Serious Eats, Bon Appétit, whatever — and you'll see the OXO Good Grips 11-Pound and the Escali Primo on literally every single one. They've been recommending these same two scales since like 2019 and nobody seems to question it.

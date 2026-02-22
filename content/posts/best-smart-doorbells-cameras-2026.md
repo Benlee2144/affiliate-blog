@@ -41,16 +41,16 @@ amazon_rating: 4.4
 amazon_review_count: 2320
 
 faq:
-  - question: "What are the best smart doorbell subscriptions are a racket — 3 worth buying in 2026?"
-    answer: "Based on our research of thousands of owner reviews and Reddit discussions, we've narrowed it down to the top picks in our guide above — covering best overall, best value, and best premium options."
-  - question: "How do we choose which smart doorbell subscriptions are a racket — 3 worth buying to recommend?"
-    answer: "We analyze hundreds of verified Amazon reviews, Reddit threads, forum discussions, and expert tests. We look for consistent patterns in owner feedback after 3-6 months of real use — not just first impressions."
-  - question: "Are expensive smart doorbell subscriptions are a racket — 3 worth buying worth it over budget options?"
-    answer: "Not always. In our testing research, some budget picks performed within 10-15% of premium options costing 3x more. We highlight where the price premium is justified and where it isn't in our guide."
-  - question: "How often is this smart doorbell subscriptions are a racket — 3 worth buying guide updated?"
-    answer: "We update this guide whenever significant new products launch or prices change substantially. We also re-check owner reviews quarterly to catch any emerging reliability issues with our recommendations."
-  - question: "Can I trust Amazon reviews for smart doorbell subscriptions are a racket — 3 worth buying?"
-    answer: "Not blindly — that's why we exist. We cross-reference Amazon reviews with Reddit discussions, forum posts, and expert tests to filter out fake reviews and identify genuine owner experiences."
+  - question: "How much do smart doorbell subscriptions actually cost per year?"
+    answer: "Ring charges $50/year for their basic plan (one camera) or $130/year for Ring Protect Plus (unlimited cameras). Google Nest is $80/year for Nest Aware or $150 for Nest Aware Plus with 60 days of history. That adds up fast — after 3 years you've spent more on the subscription than the doorbell itself. That's exactly why I switched to Eufy, which stores everything locally for free."
+  - question: "Is local storage better than cloud storage for doorbell cameras?"
+    answer: "I think so, for most people. Local storage (like a microSD card in the doorbell) means no monthly fees and your footage stays on your property — nobody at Ring or Google can access it. The downside is if someone steals the doorbell, the footage goes with it. Cloud storage protects against that but costs money forever. The Eufy E340 does both — local storage plus optional cloud backup. Best of both worlds."
+  - question: "Should I get a hardwired doorbell or a battery-powered one?"
+    answer: "If you have existing doorbell wiring, hardwired all the way. You never deal with charging, the video quality is usually better (always-on power means always-on recording), and it rings your existing chime. Battery doorbells are easier to install — literally just stick them on — but you'll be recharging every 1-3 months depending on traffic. I charge my Tapo about every 6 weeks and it's mildly annoying but not terrible."
+  - question: "Are there privacy concerns with smart doorbells recording my street?"
+    answer: "Yeah, it's a real thing. Ring has gotten heat for sharing footage with police without owner consent — they've since changed that policy but it left a bad taste. Eufy had a controversy about supposedly local footage being accessible through URLs. I'd say stick with doorbells that store locally, disable any cloud sharing features, and angle the camera to capture your porch, not your neighbor's house. Check your local laws too — some places have rules about recording public spaces."
+  - question: "Will a smart doorbell work with my existing Alexa or Google Home setup?"
+    answer: "Ring works best with Alexa (Amazon owns Ring, so obviously). Google Nest doorbells pair with Google Home. Eufy works with both Alexa and Google but the integration isn't as smooth — you can view the feed but some features are app-only. If you're deep in one ecosystem, buy the matching doorbell and everything just works. Mixing ecosystems means more apps and more frustration."
 ---
 
 Everyone tells you Ring is the gold standard for video doorbells. Every "best of" list puts it at the top. Your neighbor has one. Your parents have one. It's basically the Kleenex of doorbell cameras.

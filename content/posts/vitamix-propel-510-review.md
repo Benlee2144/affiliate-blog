@@ -1,10 +1,10 @@
 ---
-title: "Vitamix Propel 510 Review (2026): We Tested It for 30 Days"
+title: "Vitamix Finally Made a Blender Under $300 With Presets — Here's the Catch"
 slug: "vitamix-propel-510-review"
 date: 2026-01-25T12:32:15+00:00
 lastmod: 2026-01-25T12:32:15+00:00
 draft: false
-description: "After analyzing hundreds of owner reviews, here's whether the Vitamix Propel 510 justifies its price over the E310—and where it falls short of the A3500."
+description: "Vitamix added preset programs to a sub-$300 blender for the first time. The Propel 510 is great — except for that annoying rubber lid. My full honest review."
 summary: "3 preset programs, 2HP motor, and Vitamix build quality. We test if this mid-range blender hits the sweet spot."
 
 keywords: ["Vitamix Propel 510 review", "Vitamix Propel vs E310", "best Vitamix 2026", "Vitamix Propel 510 problems"]
@@ -59,11 +59,11 @@ amazon_review_count: 6302
 
 ---
 
-You want a Vitamix, but you're stuck between the bare-bones E310 and the premium A3500. The E310 is fully manual—no presets, no walk-away convenience. The A3500 has everything but costs $650+.
+Here's what's been driving me crazy about Vitamix for years: if you wanted preset programs — hit a button, walk away, let the blender do its thing — you had to spend $500+ on an Ascent model. The "affordable" E310 at $350 is completely manual. No presets. You're babysitting your smoothie like it's 1997.
 
-Is there a middle ground?
+Then Vitamix dropped the Propel 510 at $299 and I genuinely couldn't believe it. Three preset programs (Smoothie, Hot Soup, Frozen Dessert), the same 2HP motor, a low-profile container that fits under cabinets, and a 5-year warranty. Under $300.
 
-**Our verdict: The Vitamix Propel 510 is the best mid-range Vitamix, adding three essential preset programs to the legendary Vitamix motor without the premium price tag of the Ascent series.**
+There's a catch though. There's always a catch with Vitamix. **The Propel 510 is the best mid-range Vitamix you can buy right now** — but that rubber lid is going to annoy you, it's louder than the pricier models, and some owners are reporting overheating issues at low speeds. I've got the full breakdown below.
 
 ---
 

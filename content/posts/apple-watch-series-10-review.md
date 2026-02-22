@@ -18,8 +18,8 @@ product_image: "/images/products/apple-watch-10-1.jpg"
 brand: "Apple"
 rating: 4.6
 price: "$399.00"
-affiliate_link: "https://www.amazon.com/dp/B0DGJ8HXZ5?tag=amazonfi08e0c-20"
-asin: "B0DGJ8HXZ5"
+affiliate_link: "https://www.amazon.com/dp/B0DGHQ2QH6?tag=amazonfi08e0c-20"
+asin: "B0DGHQ2QH6"
 
 author: "Ben Arp"
 showToc: true
@@ -104,7 +104,7 @@ The Series 10 refines Apple's smartwatch formula to near-perfection for iPhone u
 - Budget is tight (Apple Watch SE provides 80% of features)
 - You need rugged durability for extreme sports (get Ultra 2)
 
-{{< cta-button url="https://www.amazon.com/dp/B0DGJ8HXZ5?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
+{{< cta-button url="https://www.amazon.com/dp/B0DGHQ2QH6?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
 
 ---
 
@@ -477,7 +477,7 @@ The Apple Watch Series 10 represents the maturation of Apple's smartwatch vision
 
 For iPhone users seeking their first smartwatch or upgrading from Series 6 or earlier, the Series 10 delivers excellent value despite its limitations. The health features, app ecosystem, and daily convenience justify the premium for most users—just prepare for daily charging and the realities of being locked into Apple's ecosystem.
 
-{{< cta-button url="https://www.amazon.com/dp/B0DGJ8HXZ5?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
+{{< cta-button url="https://www.amazon.com/dp/B0DGHQ2QH6?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
 
 ---
 

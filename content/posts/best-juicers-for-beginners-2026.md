@@ -43,16 +43,16 @@ amazon_rating: 4.6
 amazon_review_count: 5807
 
 faq:
-  - question: "What are the best i was wrong about juicers in 2026?"
-    answer: "Based on our research of thousands of owner reviews and Reddit discussions, we've narrowed it down to the top picks in our guide above — covering best overall, best value, and best premium options."
-  - question: "How do we choose which i was wrong about juicers to recommend?"
-    answer: "We analyze hundreds of verified Amazon reviews, Reddit threads, forum discussions, and expert tests. We look for consistent patterns in owner feedback after 3-6 months of real use — not just first impressions."
-  - question: "Are expensive i was wrong about juicers worth it over budget options?"
-    answer: "Not always. In our testing research, some budget picks performed within 10-15% of premium options costing 3x more. We highlight where the price premium is justified and where it isn't in our guide."
-  - question: "How often is this i was wrong about juicers guide updated?"
-    answer: "We update this guide whenever significant new products launch or prices change substantially. We also re-check owner reviews quarterly to catch any emerging reliability issues with our recommendations."
-  - question: "Can I trust Amazon reviews for i was wrong about juicers?"
-    answer: "Not blindly — that's why we exist. We cross-reference Amazon reviews with Reddit discussions, forum posts, and expert tests to filter out fake reviews and identify genuine owner experiences."
+  - question: "What's the difference between a centrifugal and masticating juicer?"
+    answer: "Centrifugal juicers use a fast-spinning blade to shred produce — they're loud, fast, and cheaper. Masticating (cold press) juicers crush produce slowly with an auger. The slow press extracts more juice, keeps more nutrients intact, and handles leafy greens way better. But masticating juicers cost 2-3x more and take longer. For beginners, I'd start centrifugal unless you know you'll juice daily."
+  - question: "Is juicing actually healthy or am I just making expensive sugar water?"
+    answer: "It depends what you're juicing. Straight fruit juice? Yeah, that's basically sugar water with vitamins. An apple-carrot-ginger juice has like 30g of sugar. But if you're doing mostly greens — spinach, kale, cucumber, celery — with just a little fruit for taste, it's a legitimately good way to get nutrients. My doctor's rule was 80% vegetables, 20% fruit. I aim for that and my bloodwork actually improved."
+  - question: "How long does it really take to clean a juicer?"
+    answer: "This is the thing nobody talks about honestly. My Breville takes about 3-4 minutes to disassemble and rinse if I do it right after juicing. If I let it sit for an hour, that pulp dries and turns into concrete — then it's a 10-minute scrubbing project. Budget juicers with more parts or weird crevices can take even longer. Rinse immediately. I can't stress this enough."
+  - question: "Can you juice bananas, avocados, or berries?"
+    answer: "Bananas and avocados are basically a no — they're too soft and mushy, they just clog the strainer and you get almost zero juice. Blend those instead. Berries work okay in masticating juicers but centrifugal ones turn them into a seedy mess. Stick to firm fruits and veggies: apples, carrots, celery, cucumbers, ginger, beets, oranges. Those are your juicer's sweet spot."
+  - question: "Is a $50 juicer worth it or should I spend more?"
+    answer: "I started with a cheap one and regretted it. The motor burned out, it sprayed juice everywhere, and it wasted so much produce that the 'savings' disappeared fast. A $50 juicer extracts maybe 60% of the juice — a $150-200 one gets you closer to 80%. Over a few months of daily juicing, you actually save money on produce with the better machine. I'd say $100 is the minimum for something you won't hate using."
 ---
 
 I'll be honest — We used to think juicers were one of those kitchen appliances people buy, use twice, and then shove in a cabinet forever. Like a bread maker. Or one of those waffle irons shaped like a character from Star Wars.

@@ -18,8 +18,8 @@ product_image: "/images/products/airpods-pro-3-1.jpg"
 brand: "Apple"
 rating: 4.3
 price: "$249.00"
-affiliate_link: "https://www.amazon.com/dp/B0DGJ9HD5V?tag=amazonfi08e0c-20"
-asin: "B0DGJ9HD5V"
+affiliate_link: "https://www.amazon.com/dp/B0FQFB8FMG?tag=amazonfi08e0c-20"
+asin: "B0FQFB8FMG"
 
 author: "Ben Arp"
 showToc: true
@@ -87,7 +87,7 @@ Who's right? After analyzing hundreds of owner reviews and Reddit threads, here'
 - You're on Android (get Sony XM5 instead)
 - Budget is tight (Pro 2 is often discounted)
 
-{{< cta-button url="https://www.amazon.com/dp/B0DGJ9HD5V?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
+{{< cta-button url="https://www.amazon.com/dp/B0FQFB8FMG?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
 
 ---
 
@@ -373,7 +373,7 @@ The AirPods Pro 3 are Apple's most capable earbuds ever—but "most features" do
 
 If you specifically need the health features or crave maximum ANC, the Pro 3 delivers. Everyone else should seriously consider the discounted Pro 2.
 
-{{< cta-button url="https://www.amazon.com/dp/B0DGJ9HD5V?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
+{{< cta-button url="https://www.amazon.com/dp/B0FQFB8FMG?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
 
 ---
 

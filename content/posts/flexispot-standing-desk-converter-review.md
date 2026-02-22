@@ -18,8 +18,8 @@ product_image: "/images/products/flexispot-desk-1.jpg"
 brand: "FlexiSpot"
 rating: 4.8
 price: "$299.99"
-affiliate_link: "https://www.amazon.com/dp/B089NDSDQM?tag=amazonfi08e0c-20"
-asin: "B089NDSDQM"
+affiliate_link: "https://www.amazon.com/dp/B08CC4DDGK?tag=amazonfi08e0c-20"
+asin: "B08CC4DDGK"
 
 author: "Ben Arp"
 showToc: true
@@ -103,7 +103,7 @@ The FlexiSpot consistently delivers the best balance of stability, functionality
 - You want height memory settings and electronic adjustment
 - You're ready to invest in a full standing desk replacement
 
-{{< cta-button url="https://www.amazon.com/dp/B089NDSDQM?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
+{{< cta-button url="https://www.amazon.com/dp/B08CC4DDGK?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
 
 ---
 
@@ -415,7 +415,7 @@ The FlexiSpot Standing Desk Converter succeeds because it solves a specific prob
 
 For most people exploring standing desk benefits, the FlexiSpot converter represents the most sensible entry point. It delivers genuine ergonomic improvements while respecting your existing workspace and budget constraints.
 
-{{< cta-button url="https://www.amazon.com/dp/B089NDSDQM?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
+{{< cta-button url="https://www.amazon.com/dp/B08CC4DDGK?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
 
 ---
 

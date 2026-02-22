@@ -96,7 +96,7 @@ The Ninja blends greens fine too, but you gotta stop and push stuff down more of
 
 Not even close. The [Ninja BL770](https://www.amazon.com/dp/B00939I7EK?tag=amazonfi08e0c-20) absolutely destroys ice. That 1500W motor and those stacked blades were basically designed for this. Snow-like consistency in about 10 seconds.
 
-The [KitchenAid K400](https://www.amazon.com/dp/B08LDC75KF?tag=amazonfi08e0c-20) handles ice, but it takes longer and the results are less uniform. You get some powder and some chunks.
+The [KitchenAid K400](https://www.amazon.com/dp/B09TD47KSZ?tag=amazonfi08e0c-20) handles ice, but it takes longer and the results are less uniform. You get some powder and some chunks.
 
 **Winner: Ninja, decisively.**
 
@@ -445,7 +445,7 @@ Both blenders became integral to our kitchen routine, but usage patterns reveale
 - Ice crushing is important to you
 - You don't mind replacing a gasket every year or so
 
-**Get the [KitchenAid K400](https://www.amazon.com/dp/B08LDC75KF?tag=amazonfi08e0c-20) if:**
+**Get the [KitchenAid K400](https://www.amazon.com/dp/B09TD47KSZ?tag=amazonfi08e0c-20) if:**
 - You already have a food processor and just need a blender
 - Noise level matters (early mornings, apartments, sleeping babies)
 - Build quality and longevity are priorities
@@ -463,4 +463,4 @@ Now if you'll excuse me, We need to go make a smoothie. In the KitchenAid. Don't
 
 {{< cta-button url="https://www.amazon.com/dp/B00939I7EK?tag=amazonfi08e0c-20" text="Check Ninja BL770 Price on Amazon" >}}
 
-{{< cta-button url="https://www.amazon.com/dp/B08LDC75KF?tag=amazonfi08e0c-20" text="Check KitchenAid K400 Price on Amazon" >}}
+{{< cta-button url="https://www.amazon.com/dp/B09TD47KSZ?tag=amazonfi08e0c-20" text="Check KitchenAid K400 Price on Amazon" >}}

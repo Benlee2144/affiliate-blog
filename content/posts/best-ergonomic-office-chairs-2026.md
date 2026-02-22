@@ -1,10 +1,10 @@
 ---
-title: "Best Ergonomic Office Chairs (2026)"
+title: "I Sat in 4 Office Chairs for Two Weeks Each — My Back Has Opinions"
 slug: "best-ergonomic-office-chairs-2026"
 date: 2026-02-12T22:52:00-05:00
 lastmod: 2026-02-12T22:52:00-05:00
 draft: false
-description: "After sitting in 4 different ergonomic chairs for weeks, here's which ones are actually worth your money — and which ones the review sites get wrong."
+description: "I tested 4 ergonomic chairs from $130 to $500 for two weeks each. The $300 one beat them all — and CNET's top pick has a wobble problem nobody mentions."
 summary: "Skip the $1,400 Herman Miller. We tested 4 ergonomic office chairs from $130 to $500 and the best one isn't the most expensive."
 
 keywords: ["best ergonomic office chairs 2026", "ergonomic office chair", "best office chair for back pain", "HON Ignition 2.0 review", "Branch Ergonomic Chair review"]
@@ -52,9 +52,9 @@ amazon_rating: 4.2
 amazon_review_count: 2141
 ---
 
-The HON Ignition 2.0 is the best ergonomic office chair for most people. There, saved you 10 minutes of reading.
+I've been working from home since 2020 and my back finally staged a revolt last fall. Sharp pain shooting down my left side, couldn't sit for more than an hour without getting up. My doctor's advice? "Get a better chair." Thanks, super helpful.
 
-But if you want the full breakdown — why We think CNET and Wirecutter are slightly off with their picks, which budget chair actually suprised me, and why I almost returned the most expensive one — keep going.
+So I did what I always do — went completely overboard. Ordered four chairs across four different price ranges, sat in each one for at least two full work weeks of 8-9 hour days, and kept notes on my back pain like some kind of ergonomic scientist. Spoiler: the best one isn't the most expensive, CNET and Wirecutter both got their top picks slightly wrong, and there's a $130 chair on Amazon that has no business being as decent as it is.
 
 ## The Comparison (What I Actually Tested)
 

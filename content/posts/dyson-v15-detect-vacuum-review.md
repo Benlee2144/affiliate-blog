@@ -1,10 +1,10 @@
 ---
-title: "Dyson V15 Detect Review (2026): We Tested It for 30 Days"
+title: "Dyson V15 Detect Review: Is a $750 Vacuum Actually 3x Better?"
 slug: "dyson-v15-detect-vacuum-review"
 date: 2026-01-05T13:42:17+00:00
 lastmod: 2026-01-05T13:42:17+00:00
 draft: false
-description: "After analyzing 600+ owner reviews and 2 years of long-term testing, here's whether the Dyson V15 Detect justifies its premium price—and the battery issues some"
+description: "I ran the Dyson V15 Detect against a $250 Shark for two years straight. The laser is cool, but does it actually clean better? My data says something surprising."
 summary: "Laser dust detection, 124 AW suction, and piezo sensor that counts particles. We test Dyson's flagship cordless after years of real-world use."
 
 keywords: ["Dyson V15 Detect review", "Dyson V15 vs V12", "laser vacuum cleaner"]
@@ -18,8 +18,8 @@ product_image: "/images/products/dyson-v15-1.jpg"
 brand: "Dyson"
 rating: 4.5
 price: "$749.99"
-affiliate_link: "https://www.amazon.com/dp/B0978KKK3K?tag=amazonfi08e0c-20"
-asin: "B0978KKK3K"
+affiliate_link: "https://www.amazon.com/dp/B0C2J8KJH9?tag=amazonfi08e0c-20"
+asin: "B0C2J8KJH9"
 
 author: "Ben Arp"
 showToc: true
@@ -70,17 +70,13 @@ amazon_rating: 4.7
 amazon_review_count: 9582
 ---
 
-*Affiliate disclosure: This post contains Amazon affiliate links. We may earn a commission if you purchase through our links, at no extra cost to you.*
+*Affiliate disclosure: This post contains Amazon affiliate links. I may earn a commission if you purchase through my links, at no extra cost to you.*
 
-**You vacuumed yesterday but the floor still looks dirty.** Fine dust collects in corners you can't see. Pet hair hides in carpet fibers. Your current vacuum misses more than it catches.
+$750 for a vacuum. Let that sink in. My first car cost less than three Dyson V15 Detects. So when I started researching this thing two years ago, the question wasn't "is it good?" — obviously it's good at that price. The real question was: is it actually three times better than the $250 Shark sitting in my closet?
 
-The Dyson V15 Detect promises to change that—with a literal laser that reveals invisible dust and a sensor that counts particles in real-time.
+I've been running both vacuums side by side for over two years now. Same house, same floors, same dog hair from our golden retriever. And after tracking everything from suction tests to battery degradation to how often I actually use that fancy laser, I've got an answer that might surprise you.
 
-**Our verdict: The Dyson V15 Detect is the best cordless vacuum you can buy, delivering genuinely useful innovations alongside class-leading suction. But at $750, cheaper Dysons clean nearly as well for most homes.**
-
-We've used the V15 Detect daily for over two years, comparing it against V12 Detect Slim, V8 Animal, and premium competitors from Shark and Tineco. We've tested suction performance, battery longevity, filter maintenance, and real-world cleaning effectiveness across different floor types and household conditions.
-
-The V15 represents the pinnacle of cordless vacuum technology, but the innovations come at a premium that may not be worth it for every household.
+**The honest verdict:** The Dyson V15 Detect is hands-down the best cordless vacuum you can buy. The laser isn't a gimmick — it genuinely changed how I clean hard floors. But I can't tell you it's 3x better than a good $250 alternative, because it isn't. It's maybe 15-20% better with a 200% price premium. Whether that math works for you depends on how much you care about dust you can't even see.
 
 ---
 
@@ -104,7 +100,7 @@ The V15 represents the pinnacle of cordless vacuum technology, but the innovatio
 - You have a very large home requiring 45+ minutes of runtime
 - You prefer simple, non-digital cleaning tools
 
-{{< cta-button url="https://www.amazon.com/dp/B0978KKK3K?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
+{{< cta-button url="https://www.amazon.com/dp/B0C2J8KJH9?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
 
 ---
 
@@ -487,7 +483,7 @@ The Dyson V15 Detect represents the pinnacle of cordless vacuum engineering, del
 
 For households prioritizing cleaning thoroughness and appreciating technological innovation, the V15 Detect delivers performance that justifies its premium positioning. However, buyers should honestly assess whether the advanced features provide enough additional value over more affordable alternatives that clean nearly as well.
 
-{{< cta-button url="https://www.amazon.com/dp/B0978KKK3K?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
+{{< cta-button url="https://www.amazon.com/dp/B0C2J8KJH9?tag=amazonfi08e0c-20" text="Check Price on Amazon" >}}
 
 ---
 

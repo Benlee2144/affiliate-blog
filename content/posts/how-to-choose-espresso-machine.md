@@ -25,16 +25,16 @@ cover:
     alt: "How To Choose Espresso Machine product image with detailed view and professional lighting"
 
 faq:
-  - question: "What's the most important feature when buying a espresso machine?"
-    answer: "It depends on your specific use case, but for most people, reliability and core performance matter more than extra features. We break down the key decision factors in our buying framework above."
-  - question: "How much should I spend on a espresso machine?"
-    answer: "The sweet spot for most people is the mid-range — you get 90% of the performance of premium models at 50-60% of the price. We outline specific budget tiers and what you get at each level in our guide."
-  - question: "What are the most common mistakes when buying a espresso machine?"
-    answer: "The biggest mistake is overpaying for features you won't use. The second most common is buying based on brand name alone rather than actual performance. Our guide helps you avoid both."
-  - question: "Should I buy a espresso machine online or in store?"
-    answer: "Online typically offers better prices and selection, especially from Amazon where you can easily return items. However, some products benefit from hands-on testing if a store near you carries them."
-  - question: "How often should I replace my espresso machine?"
-    answer: "Most quality products in this category last 3-7 years with proper care. We discuss longevity expectations and maintenance tips for each recommendation in our guide."
+  - question: "Do I really need a separate grinder or can I use the built-in one?"
+    answer: "If you're buying a semi-automatic, yes, get a separate grinder. It's the single biggest upgrade you can make. Built-in grinders on machines like the Barista Express are fine to start, but you'll hit a ceiling fast. I'd rather see someone spend $300 on a grinder and $200 on the machine than the other way around. For super-automatics, the built-in grinder is part of the deal and usually good enough."
+  - question: "Single boiler vs dual boiler — is the upgrade worth it?"
+    answer: "Depends on how many milk drinks you make. If you're pulling one shot of straight espresso in the morning, a single boiler is totally fine. But if you're making back-to-back lattes for the household, that wait time between brewing and steaming gets old real quick. I'd say dual boiler is worth it if you're making 3+ milk drinks a day. Otherwise, save the $500+ difference."
+  - question: "What does PID temperature control actually do and do I need it?"
+    answer: "PID keeps your brew temperature stable within about 1 degree instead of the 5-10 degree swings you get with basic thermostats. Does it matter? Honestly, I couldn't taste the difference until I'd been pulling shots for about 6 months. If you're a beginner, don't stress about it. If you're spending over $600 on a machine, it should have PID — that's the price point where it starts being standard."
+  - question: "How much does it actually cost per shot compared to a coffee shop?"
+    answer: "I did the math on my setup. Beans cost me about $0.50-0.75 per double shot using good quality whole beans. Add in milk, electricity, water filter replacements, and wear items like gaskets, and I'm at roughly $1-1.25 per latte. Compare that to $5-6 at a shop. My Bambino setup paid for itself in about 4 months of daily use. The expensive machines take longer to break even obviously."
+  - question: "Panarello steam wand vs commercial-style wand — what's the difference?"
+    answer: "The Panarello is the one with the plastic sleeve that auto-froths milk. It's easier for beginners but it makes thick, bubbly foam — more like cappuccino foam from a gas station machine. A commercial-style wand gives you actual microfoam for latte art, but there's a real learning curve. Took me about 2 weeks of wasting milk before I got decent microfoam. If you care about latte art or silky texture, skip the Panarello."
 ---
 
 I've owned 12 espresso machines over 8 years, from a $60 Nespresso knockoff to a $3,000 prosumer setup. Here's what actually matters when choosing an espresso machine — and why most people should probably start with something cheaper than they're considering.
