@@ -54,7 +54,7 @@ Here are our top picks across different categories, each tested for sound qualit
 
 ## 1. Sony WH-CH720N - Best Overall Under $100
 
-**Price: $89-99** | [Amazon Link](https://www.amazon.com/dp/B0BZ2PSCLK?tag=amazonfi08e0c-20)
+**Price: $89-99** | [Amazon Link](https://www.amazon.com/dp/B0BS1QCFHX?tag=amazonfi08e0c-20)
 
 Sony's mid-range wireless headphones deliver flagship features at a budget price. For Sony's premium offerings, see our [Sony WH-1000XM5 vs Bose QC Ultra comparison](/sony-wh1000xm5-vs-bose-qc-ultra-headphones/).
 
@@ -128,7 +128,7 @@ German engineering delivers exceptional comfort for long listening sessions.
 
 ## 5. JBL TUNE 760NC - Best Bass Under $100
 
-**Price: $79-89** | [Amazon Link](https://www.amazon.com/dp/B08WRZ4J5V?tag=amazonfi08e0c-20)
+**Price: $79-89** | [Amazon Link](https://www.amazon.com/dp/B0CT9XTKKM?tag=amazonfi08e0c-20)
 
 JBL's signature bass response with modern wireless features.
 
@@ -146,7 +146,7 @@ JBL's signature bass response with modern wireless features.
 
 ## 6. SteelSeries Arctis 7P - Best Gaming Headset
 
-**Price: $99 (regularly $149)** | [Amazon Link](https://www.amazon.com/dp/B08H9VGCMW?tag=amazonfi08e0c-20)
+**Price: $99 (regularly $149)** | [Amazon Link](https://www.amazon.com/dp/B0FRNHBVFY?tag=amazonfi08e0c-20)
 
 Professional gaming headset with excellent audio and microphone quality.
 
