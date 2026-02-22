@@ -15,8 +15,8 @@ product_image: "/images/products/jade-harmony-yoga-mat-1.jpg"
 brand: "JadeYoga"
 rating: 4.6
 price: "$89.95"
-affiliate_link: "https://www.amazon.com/dp/B00F3H9LJA?tag=amazonfi08e0c-20"
-asin: "B00F3H9LJA"
+affiliate_link: "https://www.amazon.com/dp/B000EC9LMM?tag=amazonfi08e0c-20"
+asin: "B000EC9LMM"
 author: "Benjamin Arp"
 showToc: true
 TocOpen: false
@@ -66,7 +66,7 @@ That one difference explains most of the price gap.
 
 I'm going to lead with this because I don't want someone who does yoga twice a month to spend $90.
 
-The [BalanceFrom GoYoga](https://www.amazon.com/dp/B0749TB2HF?tag=amazonfi08e0c-20) runs about $20–25 on Amazon. It's a 1/2-inch thick PVC mat with a textured surface and double-sided non-slip fabric backing.
+The [BalanceFrom GoYoga](https://www.amazon.com/dp/B00FO9ZRYQ?tag=amazonfi08e0c-20) runs about $20–25 on Amazon. It's a 1/2-inch thick PVC mat with a textured surface and double-sided non-slip fabric backing.
 
 **What it does well:** It's thick. At half an inch, your knees and hips get real cushioning. For beginners who spend a lot of time in tabletop, child's pose, and kneeling lunges, that extra padding actually matters. The price means you're not stressing about it getting scuffed or leaving it at the gym.
 
@@ -78,7 +78,7 @@ I still have this mat. I use it for stretching in the morning when I don't want 
 
 ## What Changed My Mind: JadeYoga Harmony
 
-I bought the [JadeYoga Harmony](https://www.amazon.com/dp/B00F3H9LJA?tag=amazonfi08e0c-20) after a friend left hers at my place for a weekend and I realized my mat had been making my practice harder.
+I bought the [JadeYoga Harmony](https://www.amazon.com/dp/B000EC9LMM?tag=amazonfi08e0c-20) after a friend left hers at my place for a weekend and I realized my mat had been making my practice harder.
 
 The grip difference is legitimately startling. In downward dog with my palms planted, I could push into the ground and my hands stayed exactly where I put them. Not slightly. Not mostly. Exactly.
 
@@ -94,7 +94,7 @@ Natural rubber has a different texture — almost slightly sticky rather than sm
 
 ## The Lululemon Answer: Reversible Mat ($88)
 
-I tested this for six weeks after buying it on sale. The Lululemon [Reversible Mat](https://www.amazon.com/dp/B07FQYLT2N?tag=amazonfi08e0c-20) at $88 is made from natural rubber on one side, polyurethane on the other.
+I tested this for six weeks after buying it on sale. The Lululemon [Reversible Mat](https://www.amazon.com/dp/B08LNRMGVW?tag=amazonfi08e0c-20) at $88 is made from natural rubber on one side, polyurethane on the other.
 
 The polyurethane side grips extremely well — better than the Jade in direct comparison, actually. The rubber side feels more like a standard mat.
 
@@ -106,7 +106,7 @@ After six months of regular use, my sample had lost some of that initial tackine
 
 ## The Premium Option: Manduka PRO ($120–$135)
 
-The [Manduka PRO](https://www.amazon.com/dp/B01MSXIZUG?tag=amazonfi08e0c-20) is the mat yoga teachers buy. Dense closed-cell natural rubber, lifetime guarantee, virtually no compression over years of use.
+The [Manduka PRO](https://www.amazon.com/dp/B08372TF5J?tag=amazonfi08e0c-20) is the mat yoga teachers buy. Dense closed-cell natural rubber, lifetime guarantee, virtually no compression over years of use.
 
 It's 6mm thick — noticeably more cushioned than the Jade at 4.7mm. For people with knee or hip issues, that extra 1.3mm makes a real difference.
 
