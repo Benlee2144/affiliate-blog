@@ -56,7 +56,7 @@ Here are our top picks for strength training, cardio, flexibility, and recoveryâ
 
 ## 1. Resistance Bands Set with Door Anchor - Best Overall Value
 
-**Price: $29** | [Amazon Link](https://www.amazon.com/dp/B07YCRKBZS?tag=amazonfi08e0c-20)
+**Price: $29** | [Amazon Link](https://www.amazon.com/dp/B07DWSPQQY?tag=amazonfi08e0c-20)
 
 Complete strength training system that replaces an entire weight room.
 
@@ -74,7 +74,7 @@ Complete strength training system that replaces an entire weight room.
 
 ## 2. Crossrope Get Lean Jump Rope - Best Cardio Equipment
 
-**Price: $19** | [Amazon Link](https://www.amazon.com/dp/B07QM8KDGK?tag=amazonfi08e0c-20)
+**Price: $19** | [Amazon Link](https://www.amazon.com/dp/B09DF9NWC7?tag=amazonfi08e0c-20)
 
 High-quality jump rope with digital counter and comfortable grip handles.
 
@@ -92,7 +92,7 @@ High-quality jump rope with digital counter and comfortable grip handles.
 
 ## 3. Gaiam Yoga Mat Premium 6mm - Best Flexibility and Comfort
 
-**Price: $39** | [Amazon Link](https://www.amazon.com/dp/B01MRIIMZ2?tag=amazonfi08e0c-20)
+**Price: $39** | [Amazon Link](https://www.amazon.com/dp/B077V135W7?tag=amazonfi08e0c-20)
 
 Extra-thick yoga mat that provides superior cushioning and grip.
 
@@ -146,7 +146,7 @@ Self-massage tool for muscle recovery and tension relief. For more advanced reco
 
 ## 6. Ab Roller with Knee Pad - Best Core Strengthening
 
-**Price: $19** | [Amazon Link](https://www.amazon.com/dp/B07DHBQKK1?tag=amazonfi08e0c-20)
+**Price: $19** | [Amazon Link](https://www.amazon.com/dp/B07RKW5H68?tag=amazonfi08e0c-20)
 
 Simple but effective tool for building core strength and stability.
 
@@ -164,7 +164,7 @@ Simple but effective tool for building core strength and stability.
 
 ## 7. Bosu Balance Trainer Mini - Best Stability Training
 
-**Price: $39** | [Amazon Link](https://www.amazon.com/dp/B08GLMBHL7?tag=amazonfi08e0c-20)
+**Price: $39** | [Amazon Link](https://www.amazon.com/dp/B07XYSFCN3?tag=amazonfi08e0c-20)
 
 Half-ball balance trainer that improves stability, coordination, and proprioception.
 
@@ -182,7 +182,7 @@ Half-ball balance trainer that improves stability, coordination, and propriocept
 
 ## 8. Fitbit Inspire 3 - Best Budget Fitness Tracker
 
-**Price: $99 $29 (frequent sales)** | [Amazon Link](https://www.amazon.com/dp/B0B4MKN1PG?tag=amazonfi08e0c-20)
+**Price: $99 $29 (frequent sales)** | [Amazon Link](https://www.amazon.com/dp/B0B5F9SZW7?tag=amazonfi08e0c-20)
 
 Basic fitness tracker that monitors activity, sleep, and health metrics. For more advanced fitness tracking features, consider our review of the [Fitbit Charge 6](/fitbit-charge-6-fitness-tracker-review/).
 
