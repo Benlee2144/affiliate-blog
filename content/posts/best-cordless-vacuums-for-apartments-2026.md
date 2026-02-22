@@ -18,8 +18,8 @@ product_image: "/images/products/dyson-v12-1.jpg"
 brand: "Dyson"
 rating: 4.7
 price: "$549.99"
-affiliate_link: "https://www.amazon.com/dp/B0CK8FP34Z?tag=amazonfi08e0c-20"
-asin: "B0CK8FP34Z"
+affiliate_link: "https://www.amazon.com/dp/B0C1PX36JB?tag=amazonfi08e0c-20"
+asin: "B0C1PX36JB"
 
 author: "Ben Arp"
 showToc: true
@@ -105,7 +105,7 @@ The real issue: still too loud for morning use
 
 ## What Actually Worked
 
-After all that, I caved and got the [Dyson V12 Detect Slim](https://www.amazon.com/dp/B0CK8FP34Z?tag=amazonfi08e0c-20).
+After all that, I caved and got the [Dyson V12 Detect Slim](https://www.amazon.com/dp/B0C1PX36JB?tag=amazonfi08e0c-20).
 
 Yeah, it's expensive. I paid $549 on sale last November (Black Friday pricing). But here's the thing — I've had it for almost four months now and nothing's broken, the battery still lasts 40+ minutes on regular mode, and my neighbors haven't complained once.
 
@@ -151,7 +151,7 @@ Also their "budget pick" Tineco GO Pet? I've seen too many Amazon reviews mentio
 
 **If money's tight**: The Dyson V8 refurbished from Amazon or eBay. Usually $200-250. It's older tech but Dyson's motors last forever and it's the quietest option under $300. Check the seller ratings carefully though.
 
-**If you want the best apartment vacuum**: Still the V12 Detect Slim. Four months in, zero regrets. [See current price](https://www.amazon.com/dp/B0CK8FP34Z?tag=amazonfi08e0c-20).
+**If you want the best apartment vacuum**: Still the V12 Detect Slim. Four months in, zero regrets. [See current price](https://www.amazon.com/dp/B0C1PX36JB?tag=amazonfi08e0c-20).
 
 **If you have pets**: The V12 with the pet hair attachment OR consider the Tineco Pure ONE S12 if you want to save $150. Just buy the extended warranty.
 

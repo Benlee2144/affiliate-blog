@@ -74,7 +74,7 @@ Revolutionary tool that dries and styles hair simultaneously for salon-quality b
 
 ## 2. FOREO LUNA Play Plus - Best Skincare Device
 
-**Price: $49** | [Amazon Link](https://www.amazon.com/dp/B072M82DKL?tag=amazonfi08e0c-20)
+**Price: $49** | [Amazon Link](https://www.amazon.com/dp/B0915PVKT5?tag=amazonfi08e0c-20)
 
 Sonic facial cleansing device that deep cleans pores and improves skin texture.
 
@@ -130,7 +130,7 @@ Professional ceramic curling iron that creates long-lasting, bouncy curls.
 
 ## 5. Olay Regenerist Micro-Sculpting Cream with Brush - Best Anti-Aging Tool
 
-**Price: $24** | [Amazon Link](https://www.amazon.com/dp/B07Q2MWXH5?tag=amazonfi08e0c-20)
+**Price: $24** | [Amazon Link](https://www.amazon.com/dp/B01DTYN4N8?tag=amazonfi08e0c-20)
 
 Motorized facial brush that enhances moisturizer absorption and improves skin texture.
 
@@ -148,7 +148,7 @@ Motorized facial brush that enhances moisturizer absorption and improves skin te
 
 ## 6. Gua Sha Stone Set with Instructions - Best Natural Facial Tool
 
-**Price: $19** | [Amazon Link](https://www.amazon.com/dp/B08CGQYD9M?tag=amazonfi08e0c-20)
+**Price: $19** | [Amazon Link](https://www.amazon.com/dp/B08RYS9Z2Q?tag=amazonfi08e0c-20)
 
 Traditional Chinese facial massage tools that promote circulation and reduce puffiness.
 
@@ -166,7 +166,7 @@ Traditional Chinese facial massage tools that promote circulation and reduce puf
 
 ## 7. Nail Drill Kit Professional Electric - Best At-Home Manicures
 
-**Price: $34** | [Amazon Link](https://www.amazon.com/dp/B08P4HGQRF?tag=amazonfi08e0c-20)
+**Price: $34** | [Amazon Link](https://www.amazon.com/dp/B0CKYJ63SG?tag=amazonfi08e0c-20)
 
 Professional electric nail file system for salon-quality manicures at home.
 
