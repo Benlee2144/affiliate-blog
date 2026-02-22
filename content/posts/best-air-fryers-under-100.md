@@ -15,8 +15,8 @@ product_image: "/images/products/cosori-pro-5qt-1.jpg"
 brand: "Cosori"
 rating: 4.5
 price: "$79.99"
-affiliate_link: "https://www.amazon.com/dp/B08P45QSX1?tag=amazonfi08e0c-20"
-asin: "B08P45QSX1"
+affiliate_link: "https://www.amazon.com/dp/B0BD4BYR11?tag=amazonfi08e0c-20"
+asin: "B0BD4BYR11"
 author: "Benjamin Arp"
 showToc: true
 TocOpen: false
@@ -119,8 +119,8 @@ If you're trying to pick the right size:
 | Household | Recommended Capacity | Pick |
 |-----------|---------------------|------|
 | 1 person | 2-3 qt | Ninja AF101 (4 qt is fine) |
-| 2 people | 4 qt | [Ninja AF101](https://www.amazon.com/dp/B07DGNJJP7?tag=amazonfi08e0c-20) |
-| 2-4 people | 5-6 qt | [Cosori Pro Gen 2](https://www.amazon.com/dp/B08P45QSX1?tag=amazonfi08e0c-20) |
+| 2 people | 4 qt | [Ninja AF101](https://www.amazon.com/dp/B07FDJMC9Q?tag=amazonfi08e0c-20) |
+| 2-4 people | 5-6 qt | [Cosori Pro Gen 2](https://www.amazon.com/dp/B0BD4BYR11?tag=amazonfi08e0c-20) |
 | 4+ people or batch cooking | 6+ qt | Cosori or step up to dual-basket models |
 
 The machine I use daily is the Cosori. The one I'm glad I have as a secondary for small batches is the Ninja. The one in my testing cabinet is the PowerXL.
