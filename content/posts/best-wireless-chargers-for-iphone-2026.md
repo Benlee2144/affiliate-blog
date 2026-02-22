@@ -15,8 +15,8 @@ product_image: "/images/products/anker-maggo-3in1-foldable-1.jpg"
 brand: "Anker"
 rating: 4.3
 price: "$13.99"
-affiliate_link: "https://www.amazon.com/dp/B09Z6FQLLT?tag=amazonfi08e0c-20"
-asin: "B09Z6FQLLT"
+affiliate_link: "https://www.amazon.com/dp/B07THHQMHM?tag=amazonfi08e0c-20"
+asin: "B07THHQMHM"
 author: "Benjamin Arp"
 showToc: true
 TocOpen: false
@@ -89,7 +89,7 @@ Two different chargers for two different use cases. That's the real answer.
 
 ## The Anker 313: Why It's the Default Recommendation
 
-The [Anker 313 Wireless Charger](https://www.amazon.com/dp/B09Z6FQLLT?tag=amazonfi08e0c-20) at $14 delivers 7.5W to iPhones. That's the maximum speed Apple allows for non-MagSafe wireless charging. The charger comes with a USB-C cable, which almost nothing in this price range does.
+The [Anker 313 Wireless Charger](https://www.amazon.com/dp/B07THHQMHM?tag=amazonfi08e0c-20) at $14 delivers 7.5W to iPhones. That's the maximum speed Apple allows for non-MagSafe wireless charging. The charger comes with a USB-C cable, which almost nothing in this price range does.
 
 It's a flat pad. You place your phone on it, there's a soft LED indicator, and it charges. There's no confusion, no setup, no app, no nothing.
 
@@ -115,7 +115,7 @@ I know "it depends" is an unsatisfying answer. But wireless chargers are one of 
 
 ## The ESR HaloLock: Best Mid-Range Pick
 
-If you decide MagSafe makes sense for you, the [ESR HaloLock MagSafe Stand](https://www.amazon.com/dp/B09JHW7P2R?tag=amazonfi08e0c-20) at $28 is the smart buy over Apple's official charger.
+If you decide MagSafe makes sense for you, the [ESR HaloLock MagSafe Stand](https://www.amazon.com/dp/B09JZ6CVRL?tag=amazonfi08e0c-20) at $28 is the smart buy over Apple's official charger.
 
 It charges at the same 15W MagSafe speed. The stand angle is adjustable. The magnets are strong — same N52 magnets Apple uses, according to ESR's spec sheet. The cable is USB-C to USB-C instead of USB-C to Lightning, which is better for most modern setups.
 
@@ -123,7 +123,7 @@ The one place it falls short: the build quality is slightly below Apple's. The m
 
 ## The Apple MagSafe Charger: Honest Assessment
 
-The official [Apple MagSafe Charger](https://www.amazon.com/dp/B09G9KHL57?tag=amazonfi08e0c-20) at $39 is the best wireless charger for iPhones — but only by a small margin over the ESR at $28.
+The official [Apple MagSafe Charger](https://www.amazon.com/dp/B0DGJ4QQ5W?tag=amazonfi08e0c-20) at $39 is the best wireless charger for iPhones — but only by a small margin over the ESR at $28.
 
 What you get for the extra $11: better cable quality, premium puck finish, Apple's warranty, and the psychological comfort of knowing you're using an official Apple accessory.
 
@@ -135,11 +135,11 @@ If you want the best and don't mind paying for it, Apple. If you want 95% of the
 
 | Charger | Price | Type | Speed | MagSafe | Best For |
 |---------|-------|------|-------|---------|---------|
-| [Anker 313 Pad](https://www.amazon.com/dp/B09Z6FQLLT?tag=amazonfi08e0c-20) | ~$14 | Flat pad | 7.5W | No | Overnight charging, tight budget |
-| [UGREEN 15W Pad](https://www.amazon.com/dp/B09QRXPQH7?tag=amazonfi08e0c-20) | ~$22 | Flat pad | 7.5W* | No | Skip — same speed, costs more |
-| [ESR HaloLock](https://www.amazon.com/dp/B09JHW7P2R?tag=amazonfi08e0c-20) | ~$28 | Stand | 15W | Yes | Best value MagSafe |
-| [Belkin Boost Charge Pro](https://www.amazon.com/dp/B09G9JJJZF?tag=amazonfi08e0c-20) | ~$50 | Pad | 7.5W | No | Overpaying for brand name |
-| [Apple MagSafe](https://www.amazon.com/dp/B09G9KHL57?tag=amazonfi08e0c-20) | ~$39 | Puck | 15W | Yes | Best-in-class, small premium over ESR |
+| [Anker 313 Pad](https://www.amazon.com/dp/B07THHQMHM?tag=amazonfi08e0c-20) | ~$14 | Flat pad | 7.5W | No | Overnight charging, tight budget |
+| [UGREEN 15W Pad](https://www.amazon.com/dp/B0FWRRT3VF?tag=amazonfi08e0c-20) | ~$22 | Flat pad | 7.5W* | No | Skip — same speed, costs more |
+| [ESR HaloLock](https://www.amazon.com/dp/B09JZ6CVRL?tag=amazonfi08e0c-20) | ~$28 | Stand | 15W | Yes | Best value MagSafe |
+| [Belkin Boost Charge Pro](https://www.amazon.com/dp/B094YXZ71J?tag=amazonfi08e0c-20) | ~$50 | Pad | 7.5W | No | Overpaying for brand name |
+| [Apple MagSafe](https://www.amazon.com/dp/B0DGJ4QQ5W?tag=amazonfi08e0c-20) | ~$39 | Puck | 15W | Yes | Best-in-class, small premium over ESR |
 
 *iPhones are limited to 7.5W on standard Qi regardless of charger wattage rating
 
