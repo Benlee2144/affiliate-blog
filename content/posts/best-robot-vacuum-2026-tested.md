@@ -15,8 +15,8 @@ product_image: "/images/products/roborock-q5-pro-1.jpg"
 brand: "Roborock"
 rating: 4.5
 price: "$349.99"
-affiliate_link: "https://www.amazon.com/dp/B0BVZKPD2N?tag=amazonfi08e0c-20"
-asin: "B0BVZKPD2N"
+affiliate_link: "https://www.amazon.com/dp/B0DWX69JVG?tag=amazonfi08e0c-20"
+asin: "B0DWX69JVG"
 author: "Benjamin Arp"
 showToc: true
 TocOpen: false
@@ -62,7 +62,7 @@ I also left things in the way — power cables semi-managed, a pet water bowl th
 
 Price: ~$350 | Suction: 5500Pa | Navigation: LiDAR
 
-The [Roborock Q5 Pro](https://www.amazon.com/dp/B0BVZKPD2N?tag=amazonfi08e0c-20) mapped my entire apartment on its first run in 34 minutes. Completely. I came back to a full floor plan with every room correctly identified except it labeled the hallway as a "room," which is technically accurate if pedantic.
+The [Roborock Q5 Pro](https://www.amazon.com/dp/B0DWX69JVG?tag=amazonfi08e0c-20) mapped my entire apartment on its first run in 34 minutes. Completely. I came back to a full floor plan with every room correctly identified except it labeled the hallway as a "room," which is technically accurate if pedantic.
 
 After mapping, I set up a daily 2am cleaning schedule. I did not think about my floors for three weeks. That's the whole promise of robot vacuums delivered.
 
@@ -78,7 +78,7 @@ After mapping, I set up a daily 2am cleaning schedule. I did not think about my 
 
 Price: ~$220 | Suction: 3000Pa | Navigation: LiDAR
 
-The [Eufy RoboVac L35 Hybrid](https://www.amazon.com/dp/B09BJ9FTQV?tag=amazonfi08e0c-20) costs $130 less than the Q5 Pro and closes the gap more than you'd expect.
+The [Eufy RoboVac L35 Hybrid](https://www.amazon.com/dp/B0CDB831GV?tag=amazonfi08e0c-20) costs $130 less than the Q5 Pro and closes the gap more than you'd expect.
 
 Mapping was accurate and completed in 38 minutes (4 more than the Q5 Pro, negligible). Navigation was very good — it covered all floor sections, though it occasionally took inefficient paths between areas on opposite sides of the apartment. Not a problem, just noticeable.
 
@@ -92,7 +92,7 @@ The suction at 3000Pa is meaningfully lower than the Q5 Pro's 5500Pa. On hardwoo
 
 Price: ~$550 | Suction: Unspecified (moderate) | Navigation: vSLAM camera
 
-The [Roomba j7+](https://www.amazon.com/dp/B094NYKTFM?tag=amazonfi08e0c-20) costs $550 and comes with a self-emptying base that holds 60 days of debris.
+The [Roomba j7+](https://www.amazon.com/dp/B094NYHTMF?tag=amazonfi08e0c-20) costs $550 and comes with a self-emptying base that holds 60 days of debris.
 
 It is genuinely excellent at one thing: avoiding obstacles. Roomba calls this "PrecisionVision" — the camera-based system identifies objects like cords, socks, and pet waste and routes around them. In my testing, it avoided every cable, navigated around the slightly-displaced pet bowl, and never got stuck.
 
@@ -104,7 +104,7 @@ The issue: you're paying $550 for that one feature, and the rest of the vacuum i
 
 Price: ~$400 | Suction: Unspecified | Navigation: Shark AI
 
-The [Shark AI Ultra](https://www.amazon.com/dp/B08LLP4K7F?tag=amazonfi08e0c-20) has good marketing. The cleaning performance was average. The navigation frustration was not average.
+The [Shark AI Ultra](https://www.amazon.com/dp/B09T4YZGQR?tag=amazonfi08e0c-20) has good marketing. The cleaning performance was average. The navigation frustration was not average.
 
 Over my 30 days, it got stuck 8 times. The Q5 Pro got stuck once. The Eufy got stuck twice. The Roomba never got stuck. The Shark got stuck on the transition strip between my kitchen and hallway — a strip it should have mapped and handled after the first two encounters — on six separate occasions.
 
@@ -125,11 +125,11 @@ I tracked how often each vacuum required manual intervention over 30 days:
 
 ## What to Buy
 
-**For most homes:** [Roborock Q5 Pro](https://www.amazon.com/dp/B0BVZKPD2N?tag=amazonfi08e0c-20) at $350. Best all-around performance, excellent pet hair handling, reliable mapping.
+**For most homes:** [Roborock Q5 Pro](https://www.amazon.com/dp/B0DWX69JVG?tag=amazonfi08e0c-20) at $350. Best all-around performance, excellent pet hair handling, reliable mapping.
 
-**Budget pick:** [Eufy RoboVac L35 Hybrid](https://www.amazon.com/dp/B09BJ9FTQV?tag=amazonfi08e0c-20) at $220. 85% of the Q5 Pro's performance at 63% of the cost. Adds mopping if you want it.
+**Budget pick:** [Eufy RoboVac L35 Hybrid](https://www.amazon.com/dp/B0CDB831GV?tag=amazonfi08e0c-20) at $220. 85% of the Q5 Pro's performance at 63% of the cost. Adds mopping if you want it.
 
-**If obstacle avoidance is critical:** [Roomba j7+](https://www.amazon.com/dp/B094NYKTFM?tag=amazonfi08e0c-20) at $550. The best at avoiding things. Buy it only if that's your primary concern.
+**If obstacle avoidance is critical:** [Roomba j7+](https://www.amazon.com/dp/B094NYHTMF?tag=amazonfi08e0c-20) at $550. The best at avoiding things. Buy it only if that's your primary concern.
 
 **Skip:** Shark AI Ultra in this price range. The navigation frustration isn't worth it when better options exist.
 
