@@ -316,5 +316,123 @@ The purpose is to make the choice visible.
 
 ---
 
+---
+
+## Genesis 3
+
+### 3:1 — "crafty" loads a neutral word
+- **Original:** עָרוּם. In **Proverbs it is consistently positive** — the
+  "prudent" person who thinks ahead (Prov 12:16, 23; 13:16; 14:8, 15, 18; 22:3).
+- **English:** KJV/ESV "crafty," NKJV "cunning" preload the verdict. "Shrewd" is
+  closer to neutral. The sound-play with עֲרוּמִּים ("naked," 2:25) is lost in
+  every version, and the chapter break makes it worse.
+- **Also:** the Hebrew calls the serpent one of the animals **God made**
+  (אֲשֶׁר עָשָׂה יְהוָה אֱלֹהִים). No identification with Satan appears anywhere in
+  Genesis 3; that reading comes from later literature (Wis 2:24; Rev 12:9).
+
+### 3:3 — three changes the woman makes, invisible without cross-reference
+- She places the forbidden tree **"in the middle of the garden"** — but 2:9 put
+  the **tree of life** there.
+- She **adds** וְלֹא תִגְּעוּ בּוֹ ("and do not touch it"), which is not in 2:17.
+- She **weakens** מוֹת תָּמוּת (emphatic infinitive absolute) to פֶּן־תְּמֻתוּן
+  ("lest you die").
+- **English:** translations render each verse accurately; nothing flags the
+  three divergences, which require holding 2:9, 2:16–17 and 3:3 side by side.
+
+### 3:5 — "like God" or "like gods"?
+- **Original:** כֵּאלֹהִים followed by **יֹדְעֵי, a masculine PLURAL participle**
+  (`Vqrmpc`). The plural form is real evidence for a plural referent.
+- **English:** KJV "as gods"; ESV/NIV "like God." The versions split, and the
+  split reflects a genuine grammatical question no version explains.
+
+### 3:6 — "with her"
+- **Original:** עִמָּהּ — the man is present for the entire exchange. He is not
+  summoned, does not travel, asks nothing, and gets one verb: וַיֹּאכַל.
+- **English:** the phrase **is** present in KJV/ESV/NIV/NRSV, but it is easy to
+  read past, and much interpretation ignores it. The Hebrew is unambiguous.
+- **Also:** וַתֵּרֶא … כִּי טוֹב replicates the divine evaluation formula of
+  Genesis 1 (וַיַּרְא אֱלֹהִים כִּי־טוֹב) word for word. No version marks it.
+
+### 3:8 — "the cool of the day"
+- **Original:** לְרוּחַ הַיּוֹם — literally "at the *rûaḥ* of the day." רוּחַ is
+  wind/breath/spirit (the same noun as 1:2). **The Hebrew names no temperature
+  and no time of day.**
+- **English:** KJV/ESV/NIV "in the cool of the day" imports evening from context.
+  A storm-wind theophany reading has been seriously proposed and is never noted.
+- **Also:** מִתְהַלֵּךְ (Hithpael of הלך) is **the tabernacle-presence verb** —
+  the same stem and root describe God among Israel in Lev 26:12; Deut 23:15;
+  2 Sam 7:6–7.
+
+### 3:14 — comparative or separative מִן?
+- **Original:** אָרוּר אַתָּה מִכָּל־הַבְּהֵמָה can mean "cursed **more than** all
+  livestock" or "cursed **from among**" them. The parallel with v. 1's
+  comparative עָרוּם מִכֹּל favors the comparative.
+- **English:** all major versions take it comparatively; the alternative is not
+  noted. Also, **"dust you shall eat" is an idiom for humiliation**
+  (Ps 72:9; Isa 49:23; Mic 7:17), not a statement about serpent diet.
+
+### 3:15 — one Hebrew verb, two English verbs
+- **Original:** יְשׁוּפְךָ and תְּשׁוּפֶנּוּ are **the same verb (שׁוּף), same stem**,
+  differing only in person and suffix. The Hebrew describes symmetrical strikes;
+  the asymmetry is only in head vs. heel. **The verb's meaning is itself
+  uncertain** (3 occurrences; the LXX read "lie in wait" both times).
+- **English:** **NIV "crush… strike"** builds a decisive asymmetry into the
+  vocabulary that the Hebrew does not supply. KJV/ESV "bruise… bruise" preserves
+  the symmetry.
+- **Also:** הוּא is masculine because **זֶרַע ("seed") is a grammatically
+  masculine collective** — Hebrew requires masculine agreement regardless of
+  whether a group or an individual is meant. The Vulgate's *ipsa* ("she") has no
+  basis in the Hebrew; the LXX's αὐτός is masculine.
+
+### 3:16–17 — one word split into two English concepts
+- **Original:** **עִצָּבוֹן (lemma 6093) is used of the woman in v. 16 and the man
+  in v. 17.**
+- **English:** NIV renders "pain" for her, "painful toil" for him. ESV uses
+  "pain" for both and is more consistent. The split creates a gendered
+  distinction the Hebrew text does not make.
+- **Also:** **neither the man nor the woman is ever said to be cursed** — אָרוּר
+  falls on the serpent (3:14) and the ground (3:17) only.
+
+### 3:16 — תְּשׁוּקָה
+- **Original:** a **3-occurrence noun** (Gen 3:16; 4:7; Song 7:11) whose sense is
+  disputed. **The LXX, Peshitta and Vulgate all read "turning,"** not "desire."
+  Gen 4:7's near-identical construction (תְּשׁוּקָה + מָשַׁל) is clearly adversarial.
+- **English:** "your desire shall be for your husband" picks one reading without
+  noting the ancient versions read otherwise. The verbs are plain imperfects, so
+  **the grammar does not settle whether this is prescriptive or descriptive.**
+
+### 3:19 — "the sweat of your face"
+- **Original:** בְּזֵעַת **אַפֶּיךָ** — אַף in the **dual**, "your two nostrils" —
+  the same organ that received the breath of life in 2:7.
+- **English:** "face" (ESV) or "brow" (NIV) loses the 2:7 echo entirely.
+- **Also:** the sentence on the man **never uses "die."** It uses שׁוּב
+  ("return") twice. Its relation to the warning of 2:17 (מוֹת תָּמוּת) is the
+  chapter's central problem, and the Hebrew uses different roots for each.
+
+### 3:20 — the naming turns active
+- **Original:** 2:23 had יִקָּרֵא, **Niphal (passive)** — "she shall be called."
+  3:20 has וַיִּקְרָא, **Qal active**, with the full formula used for the animals
+  in 2:20.
+- **English:** no version marks the shift from passive to active naming.
+
+### 3:22 — a sentence that breaks off
+- **Original:** after פֶּן ("lest") and a chain of weqatal verbs there is **no
+  apodosis**. The sentence stops (aposiopesis); v. 23 supplies the action.
+- **English:** **NIV "He must not be allowed to reach out his hand"** invents a
+  complete decree. ESV's dash and KJV's "lest…" preserve the break.
+- **Also:** here מִמֶּנּוּ genuinely **is** 1cp ("like one of **us**") — unlike
+  2:17; 3:3, 5, 11, where the same tag appears but the sense is 3ms.
+
+### 3:24 — the closing irony
+- **Original:** לִשְׁמֹר is **the same verb given to the human in 2:15**
+  (לְשָׁמְרָהּ). He was placed to guard the garden; guardians are now placed to
+  keep him out.
+- **English:** no version signals the repetition, which is the chapter's closing
+  reversal and fully visible in the Hebrew. Note also וַיַּשְׁכֵּן (Hiphil of שׁכן,
+  the root behind *mishkan*, "tabernacle") — the cherubim are *installed*, not
+  merely posted.
+
+---
+
 *Add entries as chapters are completed. Where a divergence is genuinely
 undecidable, say so — this index records ambiguity, it does not resolve it.*

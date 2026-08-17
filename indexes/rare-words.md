@@ -125,6 +125,52 @@ Honesty about uncertainty is the point of this index.
   Israel's help (Exod 18:4; Deut 33:26, 29; Ps 33:20; 121:1–2; 124:8). Nothing
   in either word implies inferiority.
 
+### שׁוּף — Gen 3:15 (×2)
+- **Lemma:** 7779 · **Morph:** `HVqi3ms/Sp2ms`, `HVqi2ms/Sp3ms`
+- **Occurrences:** 3 total — twice in this verse, plus Job 9:17 and Ps 139:11
+  (and both of those have textual difficulties of their own).
+- **Meaning: genuinely unrecovered.** Proposals: "bruise," "crush," "strike at,"
+  "snap at," "lie in wait for." **The LXX rendered it τηρέω ("watch, lie in
+  wait") in both halves of the verse** — evidence the sense was already unclear
+  by the third century BCE.
+- **Critical point:** the verse uses **the identical verb** for what the seed
+  does to the head and what the serpent does to the heel. Any English rendering
+  that uses two different verbs ("crush… strike," NIV) introduces an asymmetry
+  the Hebrew does not have.
+
+### תְּשׁוּקָה — Gen 3:16
+- **Lemma:** 8669 · **Morph:** `HNcfsc/Sp2fs`
+- **Occurrences:** 3 total — Gen 3:16; Gen 4:7 (sin's תְּשׁוּקָה toward Cain);
+  Song 7:11 (the man's תְּשׁוּקָה toward the woman).
+- **Meaning: disputed.** Traditionally "desire, longing, urge." But **the LXX,
+  Peshitta and Vulgate all render it with words for "turning/returning,"** which
+  suggests a different underlying understanding in antiquity.
+- **Best internal evidence is Gen 4:7**, where the construction is nearly
+  identical (תְּשׁוּקָה + מָשַׁל) and the sense is plainly adversarial — sin's urge
+  *to master* Cain. That parallel bears directly on how 3:16 is read.
+
+### גָּחוֹן — Gen 3:14
+- **Lemma:** 1512 · **Morph:** `HNcmsc/Sp2ms`
+- **Occurrences:** 2 only — here and Lev 11:42. In the Leviticus verse the WLC
+  marks its *waw* as an oversized letter (recorded in the source as `x-large`),
+  a scribal notation marking the middle letter of the Torah by one counting.
+- **Meaning:** belly, underside. Secure enough from context in both places.
+
+### דַּרְדַּר — Gen 3:18
+- **Lemma:** 1863 · **Morph:** `HNcmsa`
+- **Occurrences:** 2 only — here and Hos 10:8, both times paired with קוֹץ
+  ("thorn"). A thistle or similar prickly weed; the identification is
+  conventional rather than established.
+
+### לַהַט — Gen 3:24
+- **Lemma:** 3858 · **Morph:** `HNcmsc`
+- **Occurrences:** rare as a noun; the root להט means "to blaze, flame."
+- **Note:** the phrase לַהַט הַחֶרֶב הַמִּתְהַפֶּכֶת — "the flame of the sword, the
+  one turning itself" — uses a **Hithpael participle** (feminine, agreeing with
+  חֶרֶב). Whether the cherubim *hold* the sword or the flaming sword is a
+  separate stationed object is not specified: both are governed by the same
+  object marker (אֶת … וְאֵת), which reads more naturally as two distinct items.
+
 ---
 
 *Sources: `texts/morphhb/wlc/` (Westminster Leningrad Codex, OSHB morphology).

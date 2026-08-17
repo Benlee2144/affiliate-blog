@@ -233,5 +233,81 @@ and separation; Genesis 2 is a workshop — a potter and a builder.
 
 ---
 
+---
+
+## Curse
+
+| Term | Parsing | Object | Occurrences so far |
+|---|---|---|---|
+| אָרוּר | Qal **passive participle** | the serpent | Gen 3:14 |
+| אֲרוּרָה | Qal pass. part. **fem** | the ground | Gen 3:17 |
+
+**Observation:** in Genesis 3 the curse formula falls on **the serpent and the
+ground only**. Neither the man nor the woman is ever said to be cursed. This is
+an observable absence, not an argument from silence — the formula is used twice
+in the chapter and both times the object is named.
+
+---
+
+## Pain and Toil
+
+| Term | Parsing | Occurrences so far |
+|---|---|---|
+| עִצָּבוֹן | noun masc sg | Gen 3:16 (woman), 3:17 (man) |
+| עֶצֶב | noun masc sg | Gen 3:16 |
+
+**Observation:** **the same noun (lemma 6093) is used for the woman and the
+man.** English versions routinely render it "pain" in v. 16 and "toil"/"painful
+toil" in v. 17, creating a distinction the Hebrew does not make. ESV is more
+consistent here than NIV.
+
+---
+
+## Guarding — the garden and the sanctuary
+
+| Verse | Who guards | Verb |
+|---|---|---|
+| Gen 2:15 | the human, over the garden | לְשָׁמְרָהּ (Qal inf + 3fs) |
+| Gen 3:24 | the cherubim, against the human | לִשְׁמֹר (Qal inf) |
+
+**Observation:** the chapter closes by turning the human's own commission
+against him — same verb, reversed direction. Note also **וַיַּשְׁכֵּן** in 3:24,
+Hiphil of שׁכן — the root behind מִשְׁכָּן ("tabernacle") — and the cherubim, who
+reappear over the ark (Exod 25:18–22) and woven into the veil (Exod 26:31).
+Together with the עָבַד/שָׁמַר pair of 2:15, this is a sustained lexical link
+between Eden and the sanctuary.
+
+---
+
+## Knowing Good and Evil
+
+| Verse | Speaker | Phrase |
+|---|---|---|
+| Gen 2:9, 17 | narrator / God | עֵץ הַדַּעַת טוֹב וָרָע |
+| Gen 3:5 | the serpent | כֵּאלֹהִים **יֹדְעֵי** טוֹב וָרָע |
+| Gen 3:22 | **God** | כְּאַחַד מִמֶּנּוּ **לָדַעַת** טוֹב וָרָע |
+
+**Observation:** what the serpent predicts in 3:5, God affirms in 3:22 using the
+same phrase. Note that **יֹדְעֵי in 3:5 is a masculine PLURAL participle**, which
+bears on whether כֵּאלֹהִים means "like God" or "like divine beings." If
+טוֹב וָרָע is a merism (cf. 2 Sam 14:17; 19:36), the sense is comprehensive
+knowledge rather than moral information.
+
+---
+
+## The Divine Plural (running tally)
+
+| Verse | Form | Person/Number |
+|---|---|---|
+| Gen 1:26 | נַעֲשֶׂה | 1st common **plural** |
+| Gen 2:18 | אֶעֱשֶׂה | 1st common **singular** |
+| Gen 3:22 | כְּאַחַד מִמֶּ֔נּוּ | "like one of **us**" — 1cp |
+
+**Observation:** the text alternates without explanation. Record the data; the
+candidate explanations (divine council, plural of deliberation, plural of
+majesty, later Trinitarian reading) are all interpretations laid over it.
+
+---
+
 *Add to this index after each chapter. Cross-reference `indexes/rare-words.md`
 for terms whose meaning is itself uncertain.*
