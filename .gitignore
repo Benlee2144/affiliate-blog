@@ -31,3 +31,11 @@ npm-debug.log*
 # Temporary files
 *.tmp
 *.temp
+
+# Bible study database: cloned source texts (~123MB, reproducible)
+# Re-clone with the commands in BIBLE-STUDY-README.md
+texts/
+
+# Built search index (regenerate: build_index.py + add_english.py)
+bible.db
+semantic.pkl
