@@ -127,8 +127,9 @@ Honesty about uncertainty is the point of this index.
 
 ### שׁוּף — Gen 3:15 (×2)
 - **Lemma:** 7779 · **Morph:** `HVqi3ms/Sp2ms`, `HVqi2ms/Sp3ms`
-- **Occurrences:** 3 total — twice in this verse, plus Job 9:17 and Ps 139:11
-  (and both of those have textual difficulties of their own).
+- **Occurrences: 4 total** (verified by scripted lemma count) — twice in this
+  verse, plus Job 9:17 and Ps 139:11, both of which have textual difficulties of
+  their own.
 - **Meaning: genuinely unrecovered.** Proposals: "bruise," "crush," "strike at,"
   "snap at," "lie in wait for." **The LXX rendered it τηρέω ("watch, lie in
   wait") in both halves of the verse** — evidence the sense was already unclear
