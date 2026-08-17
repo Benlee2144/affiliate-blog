@@ -38,3 +38,4 @@ texts/
 
 # Built search index (regenerate: build_index.py + add_english.py)
 bible.db
+semantic.pkl

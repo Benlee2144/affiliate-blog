@@ -1,0 +1,58 @@
+{
+  "question": "Is baptism required for salvation, or is a person saved by faith apart from baptism?",
+  "note": "All lemma forms verified against bible.db before use. Greek lemmas are given as MorphGNT spells them; Hebrew as Strong's numbers.",
+  "concepts": {
+    "baptism": {
+      "greek": ["βαπτίζω", "βάπτισμα", "βαπτισμός", "βαπτιστής"],
+      "hebrew": []
+    },
+    "salvation": {
+      "greek": ["σῴζω", "σωτηρία", "σωτήρ", "σωτήριος", "ἀπολύτρωσις"],
+      "hebrew": ["3467", "3444"]
+    },
+    "faith-believing": {
+      "greek": ["πιστεύω", "πίστις", "πιστός"],
+      "hebrew": ["539"]
+    },
+    "justification-righteousness": {
+      "greek": ["δικαιόω", "δικαιοσύνη", "δίκαιος"],
+      "hebrew": ["6663", "6664", "6666"]
+    },
+    "works-law": {
+      "greek": ["ἔργον", "νόμος"],
+      "hebrew": []
+    },
+    "grace": {
+      "greek": ["χάρις", "χάρισμα"],
+      "hebrew": ["2580"]
+    },
+    "washing-cleansing": {
+      "greek": ["λούω", "λουτρόν", "νίπτω", "καθαρίζω", "καθαρισμός", "ῥαντίζω", "ῥαντισμός"],
+      "hebrew": ["7364", "2891", "2889"]
+    },
+    "circumcision-covenant-sign": {
+      "greek": ["περιτομή", "περιτέμνω", "ἀκροβυστία"],
+      "hebrew": ["4135", "5243"]
+    },
+    "new-birth-regeneration": {
+      "greek": ["παλιγγενεσία", "ἀναγεννάω", "γεννάω"],
+      "hebrew": []
+    },
+    "spirit": {
+      "greek": ["πνεῦμα"],
+      "hebrew": ["7307"]
+    },
+    "repentance": {
+      "greek": ["μετάνοια", "μετανοέω"],
+      "hebrew": ["7725"]
+    },
+    "confession-calling": {
+      "greek": ["ὁμολογέω", "ὁμολογία", "ἐπικαλέω"],
+      "hebrew": ["3034", "7121"]
+    },
+    "water": {
+      "greek": ["ὕδωρ"],
+      "hebrew": ["4325"]
+    }
+  }
+}
