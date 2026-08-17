@@ -72,6 +72,59 @@ Honesty about uncertainty is the point of this index.
   Distinct from the commoner אֹכֶל. Concentrated in Genesis, Leviticus and
   Ezekiel.
 
+### אֵד — Gen 2:6
+- **Lemma:** 108 · **Morph:** `HNcmsa`
+- **Occurrences:** 2× only (Gen 2:6; Job 36:27), and neither context settles it.
+- **Meaning: genuinely unrecovered.** Proposals: "mist," "spring," "flow,"
+  "subterranean water," "rain-cloud." The Akkadian cognate *edû* means "flood,
+  high water," which argues for a rising water source rather than vapor.
+- **Evidence of the difficulty:** KJV "mist," NIV "streams," ESV "mist,"
+  NJPS "flow." The versions disagree because the data does not decide.
+
+### בְּדֹלַח — Gen 2:12
+- **Lemma:** 916 · **Morph:** `HNcmsa`
+- **Occurrences:** 2× (Gen 2:12; Num 11:7, where manna's appearance is compared
+  to it).
+- **Meaning: uncertain.** Traditionally "bdellium," an aromatic gum resin.
+  Num 11:7 uses it for *appearance*, which suits a translucent substance —
+  hence competing proposals of pearl or a crystalline mineral. Not settled.
+
+### שֹׁהַם — Gen 2:12
+- **Lemma:** 7718 · **Morph:** `HNcmsa`
+- **A precious stone**, prominent in the priestly ephod and breastpiece
+  (Exod 28:9, 20; 39:6, 13).
+- **Meaning: uncertain.** Candidates include onyx, carnelian, beryl, malachite,
+  chrysoprase, and lapis lazuli. **The ancient versions disagree with one
+  another**, which is the clearest sign the identification was already lost.
+  English "onyx" is a convention inherited through the tradition, not a finding.
+
+### צֵלָע — Gen 2:21, 22
+- **Lemma:** 6763 · **Morph:** `HNcbpc` / `HNcbsa`
+- **Not a rare word — a rare *sense*.** צֵלָע occurs ~40× and nearly always means
+  the **side** of a structure: sides of the ark (Exod 25:12), the tabernacle's
+  side-boards (Exod 26:20, 26–27), the temple's side-chambers (1 Kgs 6:5–8),
+  the leaves of a door (1 Kgs 6:34), a hillside (2 Sam 16:13).
+- **Genesis 2:21–22 is effectively the only place rendered "rib."** The LXX's
+  πλευρά likewise means "side." An anatomical extension is reasonable, but the
+  traditional English rendering has become invisible as a choice — and v. 22
+  uses a *building* verb (בָּנָה), which fits the architectural sense.
+
+### תַּרְדֵּמָה — Gen 2:21
+- **Lemma:** 8639 · **Morph:** `HNcfsa`
+- **Meaning:** a divinely induced deep sleep, not ordinary sleep. Used of Abram
+  at the covenant of the pieces (Gen 15:12) and of Saul's camp (1 Sam 26:12);
+  cf. Jonah 1:5–6. The person is a non-participant while it lasts.
+
+### כְּנֶגְדּוֹ — Gen 2:18, 20
+- **Lemma:** k/5048 · **Morph:** `HR/R/Sp3ms` — two stacked prepositions + suffix
+- **Occurrences:** this exact form appears **only in these two verses.**
+- **Meaning:** כְּ ("as, like") + נֶגֶד ("in front of, opposite, corresponding
+  to"). Literally "as-opposite-him." The sense is *correspondence* — a
+  counterpart that matches and faces. Not similarity, and not subordination.
+- **Note:** paired with עֵזֶר, a noun that most often describes **God** as
+  Israel's help (Exod 18:4; Deut 33:26, 29; Ps 33:20; 121:1–2; 124:8). Nothing
+  in either word implies inferiority.
+
 ---
 
 *Sources: `texts/morphhb/wlc/` (Westminster Leningrad Codex, OSHB morphology).

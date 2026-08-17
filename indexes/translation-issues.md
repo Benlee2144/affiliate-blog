@@ -163,5 +163,158 @@ The purpose is to make the choice visible.
 
 ---
 
+---
+
+## Genesis 2
+
+### 2:2 — "had finished" imports a pluperfect
+- **Original:** the MT (and the WLC as transcribed) reads **בַּיּוֹם הַשְּׁבִיעִי**
+  — "**on the seventh day** God completed his work." Read plainly, God is still
+  finishing on day seven.
+- **Versional evidence:** the Samaritan Pentateuch, LXX, and Peshitta all read
+  "on the **sixth** day," removing the difficulty. **The source file reads
+  "seventh."**
+- **English:** KJV, ESV, NIV all render "**had** finished," a pluperfect that
+  quietly resolves it. Grammatically defensible (Hebrew perfective permits it),
+  but it is an interpretive choice no English reader is told about.
+
+### 2:2 — "rested" for שָׁבַת
+- **Original:** שָׁבַת means **cease, desist** — the root behind *Sabbath*. The
+  verb for resting-because-tired is נוּחַ, used in Exod 20:11.
+- **English:** "rested" (KJV/ESV/NIV) suggests recovery from fatigue. "Ceased"
+  is closer to the word.
+
+### 2:3 — "created and made"
+- **Original:** אֲשֶׁר־בָּרָא אֱלֹהִים לַעֲשׂוֹת — two verbs stacked with **no
+  conjunction**: "which God created **to make/do**" (infinitive construct).
+- **English:** KJV "created and made" supplies an "and" the Hebrew lacks;
+  ESV/NIV smooth the infinitive away entirely. The phrase is genuinely awkward
+  in Hebrew and every version has to do something with it.
+
+### 2:4 — "the LORD" is a substitution, not a translation
+- **Original:** first occurrence of the Tetragrammaton **יְהוָה**, tagged `Np`
+  (proper name), immediately in the compound יְהוָה אֱלֹהִים. Gen 1:1–2:3 used
+  אֱלֹהִים alone throughout.
+- **English:** every major version prints "LORD" in small caps, following Jewish
+  reading practice (*Adonai* in place of the Name). Readers should know that
+  small-caps LORD always marks a *name* in the underlying text, not a title.
+- **Also:** the second half of the verse reverses to **אֶרֶץ וְשָׁמָיִם**, "earth
+  and heavens," and drops the articles. The reversal marks the pivot to a
+  ground-level account; nothing signals it in English.
+
+### 2:5, 7 — the אָדָם / אֲדָמָה pun
+- **Original:** "no **ʾādām** to work the **ʾădāmâ**" (2:5); the ʾādām formed
+  from the ʾădāmâ (2:7).
+- **English:** lost in every standard version. "Human"/"humus" and
+  "earthling"/"earth" are the usual attempts; none is idiomatic.
+
+### 2:7 — "a living soul"
+- **Original:** the human **becomes** a נֶפֶשׁ חַיָּה — the identical phrase used
+  of sea creatures (1:20, 21), land animals (1:24), and every breathing thing
+  (1:30). The human does not *receive* a נֶפֶשׁ; the assembled dust-and-breath
+  **is** one.
+- **English:** **KJV "and man became a living soul"** imports body/soul dualism
+  that נֶפֶשׁ does not carry in Biblical Hebrew, and hides that the same phrase
+  described cattle a chapter earlier. ESV/NIV "living creature"/"living being"
+  are more accurate.
+- **Also:** "of the dust of the ground" turns an appositional accusative
+  (עָפָר, absolute, "formed the human — dust — from the ground") into a construct
+  chain. And נְשָׁמָה here is a different word from רוּחַ in 1:2; English flattens
+  both to "breath"/"spirit."
+
+### 2:8 — מִקֶּדֶם is spatial *or* temporal
+- **Original:** קֶדֶם means both "east" and "aforetime, of old." Both are well
+  attested.
+- **English:** KJV "eastward," ESV/NIV "in the east" — all resolve it spatially.
+  The Vulgate took it temporally (*a principio*). No version notes the option.
+
+### 2:9 — "the knowledge of good and evil"
+- **Original:** טוֹב וָרָע is very likely a **merism** — two poles for the whole
+  range, as "heavens and earth" is in 1:1 — giving "the knowledge of everything"
+  rather than moral information specifically.
+- **English:** "good and evil" reads as a moral category to English speakers.
+  The merism reading is an inference from how such pairs work elsewhere
+  (2 Sam 14:17; 19:36), not something the Hebrew states — but translations
+  cannot show that the option exists.
+- **Also:** only the **tree of life** is located "in the middle of the garden" in
+  this verse. The tree of knowledge is named without a position. (Track to 3:3,
+  where the woman places the *forbidden* tree in the middle.)
+
+### 2:15 — feminine suffixes that don't match "garden"
+- **Original:** לְעָבְדָהּ וּלְשָׁמְרָהּ — both infinitives carry **3fs** suffixes,
+  "to serve **her**, to keep **her**." But גַּן is normally masculine.
+- **Unresolved:** the suffixes may refer to אֲדָמָה ("ground," feminine) from
+  vv. 5–9, or גַּן may be treated as feminine here. The tagging records the clash
+  without resolving it.
+- **Also:** עָבַד + שָׁמַר is the **Levitical service pair** (Num 3:7–8; 18:5–6).
+  No English version conveys that this is sanctuary vocabulary.
+
+### 2:17 — "in the day you eat"
+- **Original:** בְּיוֹם + infinitive construct is a standard Hebrew idiom for
+  "**when**," not necessarily a 24-hour window — compare 2:4, בְּיוֹם עֲשׂוֹת,
+  "when [YHWH God] made."
+- **Why it matters:** much of the interpretive difficulty about ch. 3 (why the
+  humans do not die that day) rests on pressing this phrase literally. No English
+  version flags that it is idiomatic.
+- **Also:** מוֹת תָּמוּת is the infinitive-absolute construction, and elsewhere it
+  is the **legal death-sentence formula** (Exod 21:12; 1 Sam 14:44; 1 Kgs 2:37).
+
+### 2:18 — "an help meet for him"
+- **Original:** עֵזֶר כְּנֶגְדּוֹ. **עֵזֶר most often describes God** as Israel's
+  help (Exod 18:4; Deut 33:26, 29; Ps 33:20; 121:1–2; 124:8) — the word carries
+  no implication of subordination. **כְּנֶגְדּוֹ** is two stacked prepositions,
+  "as-opposite-him," i.e. corresponding, facing, matching.
+- **English:** **KJV "an help meet for him"** produced the English words
+  "helpmeet" and "helpmate" by misparsing "meet" (= suitable) as part of a
+  compound. It is a translation artifact with no Hebrew basis. "Helper" (ESV,
+  NIV) carries a modern assistant/subordinate connotation the Hebrew lacks, and
+  no standard version conveys the "corresponding to / facing" force of כְּנֶגְדּוֹ.
+- **Also:** this is the **first לֹא־טוֹב ("not good") in the Bible**, after eight
+  positive verdicts in ch. 1.
+
+### 2:19 — "had formed" harmonizes a sequence conflict
+- **Original:** a plain wayyiqtol chain — God formed the animals *after* the
+  human, the reverse of Genesis 1.
+- **English:** **NIV renders "had formed"** (pluperfect), harmonizing the two
+  accounts; KJV, ESV, NRSV render "formed" and let them differ. **Hebrew permits
+  both** — wayyiqtol can carry background information. This is one of the
+  clearest places where an English tense choice makes a harmonization invisible.
+
+### 2:21 — "rib"
+- **Original:** צֵלָע means the **side** of a structure nearly everywhere else in
+  the Hebrew Bible (Exod 25:12; 26:20, 26–27; 1 Kgs 6:5–8, 34; 2 Sam 16:13). The
+  LXX's πλευρά likewise means "side."
+- **English:** KJV, ESV, NIV, NASB, NRSV all read "rib." An anatomical extension
+  is defensible, but "side" is at least as well supported — and v. 22 uses
+  **בָּנָה, "build,"** which fits the architectural sense of the noun.
+
+### 2:23 — the אִישׁ / אִשָּׁה sound-play is folk etymology
+- **Original:** the two words are **not** from the same root; the speech plays on
+  their *sound*, a normal move in Hebrew naming speeches. Note also that
+  יִקָּרֵא is **Niphal (passive)** — "she shall be called," not "I name her" —
+  unlike the active naming of the animals (2:20) and of Eve (3:20).
+- **English:** KJV "Woman… out of Man" preserves the sound-play by an accident of
+  English etymology. But no version signals that the naming here is passive, or
+  that זֹאת ("this one") is a demonstrative used three times rather than "she."
+
+### 2:24 — description or command?
+- **Original:** יַעֲזָב (imperfect) + וְדָבַק (weqatal) are **customary** — "a man
+  leaves… and clings." There is no imperative in the verse, and עַל־כֵּן marks it
+  as the **narrator's aside**, not the human's speech.
+- **English:** KJV "shall a man leave… and shall cleave" reads as prescriptive.
+  The Hebrew does not mark the difference; English tense choices push it one way.
+- **Also:** דָּבַק is a **covenant-loyalty verb** — Ruth clinging to Naomi
+  (Ruth 1:14), Israel cleaving to YHWH (Deut 10:20; 11:22; 30:20).
+
+### 2:25 → 3:1 — a pun cut in half by the chapter break
+- **Original:** the humans are עֲרוּמִּים ("naked"); the very next word-group
+  describes the serpent as עָרוּם ("crafty"). Different roots, nearly identical
+  sound and spelling, deliberately juxtaposed.
+- **English:** lost entirely — and the medieval chapter division makes it worse
+  by separating the two halves. This is a clear case where the chapter break
+  damages the reading.
+
+---
+
 *Add entries as chapters are completed. Where a divergence is genuinely
 undecidable, say so — this index records ambiguity, it does not resolve it.*

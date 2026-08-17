@@ -145,5 +145,93 @@ reading. Record the data, not a verdict.
 
 ---
 
+---
+
+## Rest and Cessation
+
+| Term | Parsing | Sense | Occurrences so far |
+|---|---|---|---|
+| שָׁבַת | Qal | **cease, desist** — not "rest from fatigue" | Gen 2:2, 3 |
+| נוּחַ (Hiphil) | causative | cause to settle/rest | Gen 2:15 |
+
+**Observation:** the root behind *Sabbath* is שׁבת, "stop," not נוח, "rest." God
+is never depicted as tired in Gen 2:2–3; he *stops*. The other rest-root, נוּחַ,
+appears three verses later for settling the human in the garden — and it is the
+root behind the name נֹחַ (Noah).
+
+---
+
+## Holiness
+
+| Term | Parsing | Occurrences so far |
+|---|---|---|
+| קדשׁ (Piel) | factitive — "make holy" | Gen 2:3 |
+
+**Observation:** the **first** occurrence of the holiness root in the Bible is
+applied to **time** — the seventh day — not to a place, an object, or a person.
+No mountain, sanctuary, or priest comes first. The Piel is factitive: God *makes*
+it holy, rather than declaring or treating it as such.
+
+---
+
+## Naming as Authority
+
+| Actor | Construction | Occurrences so far |
+|---|---|---|
+| God names | קָרָא + לְ, active Qal | Gen 1:5, 8, 10 |
+| The human names animals | קָרָא + לְ, active Qal | Gen 2:19, 20 |
+| The woman is named | **Niphal** יִקָּרֵא — passive | Gen 2:23 |
+
+**Observation:** the human performs on the animals exactly the act God performed
+on light, darkness, sky, land and sea — same verb, same construction. But 2:23
+switches to the **passive**: "she *shall be called*," not "I name her." The
+active naming of the woman comes only at 3:20.
+
+---
+
+## Service and Guarding
+
+| Term | Parsing | Occurrences so far |
+|---|---|---|
+| עָבַד | Qal — work, serve, worship | Gen 2:5, 15 |
+| שָׁמַר | Qal — keep, guard, watch | Gen 2:15 |
+
+**Observation:** this exact verb pair describes the **Levites' duty at the
+sanctuary** (Num 3:7–8; 8:26; 18:5–6). Its appearance in Gen 2:15 is one of the
+strongest lexical links between the garden and the tabernacle. שָׁמַר returns at
+3:24, where cherubim are stationed to *guard* the way to the tree of life.
+
+---
+
+## Human and Ground (the אָדָם / אֲדָמָה pun)
+
+| Verse | What happens |
+|---|---|
+| Gen 1:25 | אֲדָמָה introduced (creeping things "of the ground") |
+| Gen 2:5 | "no **ʾādām** to work the **ʾădāmâ**" — pun stated outright |
+| Gen 2:7 | the ʾādām formed of dust from the ʾădāmâ |
+| Gen 2:9, 19 | trees and animals also brought from the ʾădāmâ |
+| Gen 2:20 | **article drops** — first anarthrous אָדָם, the slide toward a name |
+
+**Observation:** the human and the animals are formed from the same ground by
+the same verb (יָצַר). The material is identical; the differentiation is the
+breath (2:7) and the failed search for a counterpart (2:20).
+
+---
+
+## Creation Verbs Compared
+
+| Verb | Register | Object | Occurrences |
+|---|---|---|---|
+| בָּרָא | reserved for God; no material named | cosmos, life, humanity | Gen 1:1, 21, 27; 2:3, 4 |
+| עָשָׂה | ordinary "make, do" | expanse, lamps, animals | Gen 1:7, 16, 25, 26, 31; 2:2, 3, 4 |
+| יָצַר | **potter's verb** — shaping clay | the human, the animals | Gen 2:7, 8, 19 |
+| בָּנָה | **"build"** — houses, cities, altars | the woman | Gen 2:22 |
+
+**Observation:** four verbs, four registers. Genesis 1 is a cosmology of speech
+and separation; Genesis 2 is a workshop — a potter and a builder.
+
+---
+
 *Add to this index after each chapter. Cross-reference `indexes/rare-words.md`
 for terms whose meaning is itself uncertain.*
