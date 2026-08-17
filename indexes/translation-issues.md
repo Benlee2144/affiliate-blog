@@ -434,5 +434,88 @@ The purpose is to make the choice visible.
 
 ---
 
+---
+
+## Genesis 4
+
+### 4:1 — two different words spelled אֶת
+- **Original:** the verse contains lemma **853** (direct object marker) twice and
+  lemma **854** (the preposition "with") once. They are homographs; the tagging
+  distinguishes them. The last one governs יְהוָה.
+- **English:** KJV "I have gotten a man **from** the LORD" renders the
+  preposition as "from," which it does not mean (that would be מִן). ESV/NIV
+  "with the help of the LORD" adds "the help of." A minority reading takes the
+  third אֶת as the object marker — "I have gotten a man, [namely] the LORD."
+  **The tagging supports the prepositional reading**; no version flags the issue.
+
+### 4:7 — every English version supplies words the Hebrew lacks
+- **Original:** אִם־תֵּיטִיב **שְׂאֵת** — שְׂאֵת is a **noun** ("lifting up"), and
+  the clause **has no verb at all**. What is lifted is unstated: the face
+  (answering "your face has fallen"), acceptance, or forgiveness.
+- **Also:** חַטָּאת is **feminine** but רֹבֵץ is a **masculine** participle — a
+  real gender clash, often explained by reference to the Akkadian *rābiṣu*, a
+  doorway demon. And חַטָּאת means both "sin" and "sin offering."
+- **English:** KJV/ESV/NIV all supply "will you not be accepted?" None signals
+  that the Hebrew is a bare noun.
+- **Critical cross-reference:** the second half of 4:7 is nearly identical to
+  3:16 — same rare noun (תְּשׁוּקָה), same verb (מָשַׁל), same structure. **Here the
+  sense is unmistakably adversarial.** This is the best internal evidence for
+  how 3:16 should be read, and no translation makes the parallel visible.
+
+### 4:8 — a verb of speaking with no speech
+- **Original:** the MT reads "and Cain **said** to Abel his brother" followed
+  directly by the next narrative clause — **no direct speech**.
+- **Versions:** the Samaritan Pentateuch, LXX, Peshitta and Vulgate all supply
+  "let us go out to the field."
+- **English:** **NIV, ESV, NRSV print the added clause** (usually footnoted).
+  **KJV does not** — "And Cain talked with Abel his brother." Here the older
+  English follows the Hebrew manuscript and the modern versions follow the
+  ancient translations.
+
+### 4:13 — confession or complaint?
+- **Original:** גָּדוֹל עֲוֺנִי מִנְּשֹׂא. **עָוֺן means both "guilt" and
+  "punishment"; נָשָׂא means both "bear" and "forgive."** With מִן + infinitive
+  ("too X to Y"), both readings are fully grammatical:
+  - "My **punishment** is too great to **bear**" (KJV/ESV/NIV)
+  - "My **guilt** is too great to be **forgiven**" (LXX, Vulgate)
+- **Note:** נָשָׂא here is the same root as שְׂאֵת in 4:7 — the chapter's two
+  hardest cruxes turn on one root, six verses apart.
+
+### 4:15 — the "mark" of Cain
+- **Original:** וַיָּשֶׂם … **לְקַיִן** אוֹת — a sign set **for/to** Cain, using לְ
+  (dative of benefit), **not עַל ("on")**. The purpose clause states the
+  function: so that no one who found him would strike him. **It is protective.**
+- **English:** KJV/NIV/ESV/NRSV all read "put a mark **on** Cain," treating לְ as
+  if it were עַל. The popular sense of a stigma has no basis in the Hebrew.
+
+### 4:16 — a name that carries the point
+- **Original:** Cain **settles** (יָשַׁב) in the land of **נוֹד** — built on נוד,
+  the "wandering" of נָע וָנָד in vv. 12 and 14. He settles in Wandering.
+- **English:** "Nod" is meaningless in English, so the irony is invisible.
+
+### 4:18 — one man, two spellings
+- **Original:** מְחֽוּיָאֵל and מְחִיּיָאֵל appear in the same verse. **The OSHB
+  gives both the same lemma (4232)** — one person, two orthographies.
+- **English:** versions print "Mehujael" and "Mehijael," faithfully reproducing
+  the discrepancy, which can read as two people.
+
+### 4:19 — the cardinal-then-ordinal pattern, again
+- **Original:** הָאַחַת ("the one," **cardinal**) then הַשֵּׁנִית ("the second,"
+  **ordinal**) — the same construction as the days of Gen 1 and the rivers of
+  2:11–13. **Three lists in four chapters** use cardinal-first.
+- **Why it matters:** this is evidence that "day one" at 1:5 reflects a Hebrew
+  stylistic norm, not a feature unique to the creation account.
+
+### 4:26 — a passive with no subject
+- **Original:** אָז **הוּחַל** לִקְרֹא — Hophal perfect, "then **it was begun** to
+  call on the name of YHWH." **No subject is stated.**
+- **English:** KJV "then began **men**"; NIV/ESV "then **people** began." All
+  supply a subject the Hebrew withholds.
+- **Also:** the root here (lemma 2490c, "begin") is homographic with חלל "to
+  profane," which supported an ancient reading "then it was profaned." The
+  consonants are identical; the tagging chooses "begin."
+
+---
+
 *Add entries as chapters are completed. Where a divergence is genuinely
 undecidable, say so — this index records ambiguity, it does not resolve it.*
